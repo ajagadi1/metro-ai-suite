@@ -1,10 +1,10 @@
 <mxfile host="65bd71144e">
     <diagram name="1 Shell + Overview (Smart Parking)" id="oCr__hevR8KsQ2pE68q4">
-        <mxGraphModel dx="2431" dy="931" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="900" math="0" shadow="0">
+        <mxGraphModel dx="1548" dy="643" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="900" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="p1_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Header: [logo] Metro Vision AI Suite  |  App switcher: [Smart Parking v]  |  Mode pill: Scenescape / Standalone  |  Health pills: DLSPS • MQTT • Prometheus  |  Theme toggle (light/dark)  |  Quick links (Grafana, Scenescape, Node-RED)" vertex="1">
+                <mxCell id="p1_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Header: [logo] Metro Vision AI Suite  |  App name: Smart Parking  |  [Switch app] (shown only when started from the launcher)  |  Mode pill: Scenescape / Standalone  |  Health pills: DLSPS • MQTT • Prometheus  |  Theme toggle (light/dark)  |  Quick links (Grafana, Scenescape, Node-RED)" vertex="1">
                     <mxGeometry height="56" width="1280" as="geometry"/>
                 </mxCell>
                 <mxCell id="p1_sidebar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Sidebar (same on every app)&#xa;&#xa;• Overview&#xa;• Live Streams&#xa;• Analytics (app-specific)&#xa;• Events &amp; Alerts&#xa;• Pipelines (start / stop / configure)&#xa;• System Performance&#xa;• Settings&#xa;• Docs &amp; Help (QR code + link)&#xa;&#xa;External tools (collapsed):&#xa;• Scenescape UI&#xa;• Node-RED&#xa;• Grafana (advanced)&#xa;• Prometheus" vertex="1">
@@ -19,7 +19,7 @@
                 <mxCell id="p1_c3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" value="StatCard: App KPI (e.g. Occupied spots 18/24)" vertex="1">
                     <mxGeometry height="80" width="250" x="748" y="72" as="geometry"/>
                 </mxCell>
-                <mxCell id="p1_c4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" value="StatCard: Alerts (last 1h)  7&#xa;Chips (top 3 types): [Wrong way 3] [Reappearance 4] [+0 more]&#xa;Click = Events &amp; Alerts, last 1h&#xa;(slot 4 is the same component in every app; apps without alerts, e.g. Parking, show a KPI here instead, e.g. Free spots 6/24)" vertex="1">
+                <mxCell id="p1_c4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" value="StatCard: Alerts (last 1h)  7&#xa;[Wrong way 3] [Reappearance 4] [+0 more]&#xa;Click = Events &amp; Alerts" vertex="1">
                     <mxGeometry height="80" width="250" x="1014" y="72" as="geometry"/>
                 </mxCell>
                 <mxCell id="p1_v1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#999999;fontSize=11;" value="Live: Camera 1 (WebRTC + overlays)  [Status: Running]" vertex="1">
@@ -49,7 +49,7 @@
                 <mxCell id="p1_bottom" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Table: Pipelines at a glance  |  Name | Source | Model | Device (CPU/GPU/NPU) | FPS | Status | [Stop]     (full control on Pipelines page)" vertex="1">
                     <mxGeometry height="88" width="1048" x="216" y="696" as="geometry"/>
                 </mxCell>
-                <mxCell id="p1_note1" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" value="NOTE: bottom-row gauges replace Grafana &#39;System Performance&#39; stat panels (data: metrics-manager -&gt; UI backend). Pages with filters get a shared Filter bar under the header: Time range [Live | 5m | 1h | 15d], Refresh [5s], app filters (scene, region, intersection, stream)" vertex="1">
+                <mxCell id="p1_note1" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" value="NOTE: stat card slot 4 is the same component in every app; apps without alerts (e.g. Parking) show a KPI there instead. Bottom-row gauges replace Grafana &#39;System Performance&#39; stat panels (data: metrics-manager -&gt; UI backend). Pages with filters get a shared Filter bar under the header: Time range [Live | 5m | 1h | 15d], Refresh [5s], app filters (scene, region, intersection, stream)" vertex="1">
                     <mxGeometry height="36" width="1048" x="216" y="788" as="geometry"/>
                 </mxCell>
                 <mxCell id="p1_qr" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="Modal (opened from sidebar &#39;Docs &amp; Help&#39;): &#39;Scan for Documentation&#39; - [ QR code image ] - link &#39;&lt;App&gt; Documentation&#39;. One per app, same as the QR panel on today&#39;s Grafana dashboards (and DT / agent pages)" vertex="1">
@@ -59,11 +59,11 @@
         </mxGraphModel>
     </diagram>
     <diagram name="2 System Performance" id="zB9zJ3VlH_NrdRWgGOsM">
-        <mxGraphModel dx="1814" dy="851" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="820" math="0" shadow="0">
+        <mxGraphModel dx="1472" dy="611" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="820" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="p2_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Header (shared): App switcher | Mode pill | Health pills | Theme toggle" vertex="1">
+                <mxCell id="p2_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Header (shared): App name | [Switch app] (only when started from the launcher) | Mode pill | Health pills | Theme toggle" vertex="1">
                     <mxGeometry height="56" width="1280" as="geometry"/>
                 </mxCell>
                 <mxCell id="p2_sidebar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Sidebar (shared)&#xa;&#xa;• Overview&#xa;• Live Streams&#xa;• Analytics&#xa;• Events &amp; Alerts&#xa;• Pipelines&#xa;• [System Performance]  &lt;- active&#xa;• Settings" vertex="1">
@@ -114,14 +114,14 @@
                 <mxCell id="p2_attr" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Table (NEW vs Grafana): Which pipeline runs on which device  |  Pipeline | Model | Device | FPS | Latency   (links a load spike to a pipeline; needs pipeline metadata from DLSPS)" vertex="1">
                     <mxGeometry height="64" width="1048" x="216" y="652" as="geometry"/>
                 </mxCell>
-                <mxCell id="p2_nodes" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;dashed=1;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Strip (Smart Corridor only, shown when 'All nodes' is selected): one chip per node  |  [Parent: Online  CPU 41% iGPU 55% NPU 8%]  [Child 1: Online ...]  [Child 2: Online ...]  [Child 3: Status: Unreachable, last seen 2 min ago]   Click a chip = select that node. Needs each child to expose metrics (open point). Scene-linking status stays in Scenescape UI (link in sidebar)." vertex="1">
+                <mxCell id="p2_nodes" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;dashed=1;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Strip (Smart Corridor only, shown when &#39;All nodes&#39; is selected): one chip per node  |  [Parent: Online  CPU 41% iGPU 55% NPU 8%]  [Child 1: Online ...]  [Child 2: Online ...]  [Child 3: Status: Unreachable, last seen 2 min ago]   Click a chip = select that node. Needs each child to expose metrics (open point). Scene-linking status stays in Scenescape UI (link in sidebar)." vertex="1">
                     <mxGeometry height="64" width="1048" x="216" y="724" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram name="3 Pipelines (no command line)" id="uZVliS_OAvkwxJhShb-S">
-        <mxGraphModel dx="1814" dy="851" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="820" math="0" shadow="0">
+        <mxGraphModel dx="1454" dy="604" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="820" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -143,14 +143,14 @@
                 <mxCell id="p3_events" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Table: Live events from this pipeline  |  Time | Event | Details" vertex="1">
                     <mxGeometry height="244" width="692" x="572" y="388" as="geometry"/>
                 </mxCell>
-                <mxCell id="p3_setup" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff9e5;strokeColor=#d6b656;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Card (replaces install.sh / sample_start.sh / sample_stop.sh / curl):&#xa;Stack control: [Start all] [Stop all] [Restart]    Service health: dlstreamer-pipeline-server OK | mediamtx OK | broker OK | grafana OK | node-red OK | prometheus OK | metrics-manager OK&#xa;Read-only log viewer (tail of selected service) instead of a terminal   |   Model/video upload   |   Device capability check (CPU / iGPU / NPU detected?)" vertex="1">
+                <mxCell id="p3_setup" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff9e5;strokeColor=#d6b656;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Card (replaces curl and log digging; starting and stopping the whole app is done in the launcher via [Switch app]):&#xa;Service health: dlstreamer-pipeline-server OK | mediamtx OK | broker OK | grafana OK | node-red OK | prometheus OK | metrics-manager OK&#xa;Read-only log viewer (tail of selected service) instead of a terminal   |   Model/video upload   |   Device capability check (CPU / iGPU / NPU detected?)" vertex="1">
                     <mxGeometry height="136" width="1048" x="216" y="648" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram name="4 App-specific Analytics variants" id="H7-dhIdpCxOCxONed6Kg">
-        <mxGraphModel dx="1459" dy="685" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="720" math="0" shadow="0">
+        <mxGraphModel dx="1335" dy="688" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="720" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -227,7 +227,7 @@
         </mxGraphModel>
     </diagram>
     <diagram name="5 Architecture" id="pv3uMOrHCA6Ulf5X8fRe">
-        <mxGraphModel dx="1290" dy="606" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="720" math="0" shadow="0">
+        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1300" pageHeight="720" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -237,7 +237,7 @@
                 <mxCell id="p5_nginx" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;" value="nginx reverse proxy (existing)&#xa;/  -&gt; Unified UI&#xa;/api -&gt; UI backend&#xa;/grafana /nodered /prometheus /scenescape (kept)" vertex="1">
                     <mxGeometry height="110" width="210" x="270" y="260" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_bff" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;spacingLeft=6;" value="UI backend (generalised from console-addon Flask app)&#xa;• /api/app (app manifest: name, nav, panels)&#xa;• /api/metrics + SSE /stream/metrics (CPU/iGPU/NPU)&#xa;• /api/pipelines start/stop, /api/zone&#xa;• /api/events (MQTT -&gt; SSE), /api/health&#xa;• WHEP proxy (video)&#xa;• Stack control (compose wrapper)" vertex="1">
+                <mxCell id="p5_bff" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;spacingLeft=6;" value="UI backend (generalised from console-addon Flask app)&#xa;• /api/app (app manifest: name, nav, panels)&#xa;• /api/metrics + SSE /stream/metrics (CPU/iGPU/NPU)&#xa;• /api/pipelines start/stop, /api/zone&#xa;• /api/events (MQTT -&gt; SSE), /api/health&#xa;• WHEP proxy (video)&#xa;• (whole-app start/stop is done by the launcher, not here)" vertex="1">
                     <mxGeometry height="170" width="290" x="540" y="230" as="geometry"/>
                 </mxCell>
                 <mxCell id="p5_prom" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" value="Prometheus  &lt;- metrics-manager (qmmd, :9273/:9274)  &lt;- otel-collector" vertex="1">
@@ -263,6 +263,9 @@
                 </mxCell>
                 <mxCell id="p5_mm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="NEW FINDING: metrics-manager exposes its own API (:9090  /api/v1/capabilities, /metrics/stream SSE, /health) - used by the Traffic Intersection Agent. Backend can use it for live CPU/iGPU/NPU push + hardware identity; Prometheus only for history" vertex="1">
                     <mxGeometry height="70" width="690" x="540" y="560" as="geometry"/>
+                </mxCell>
+                <mxCell id="p5_launcher" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff9e5;strokeColor=#d6b656;fontSize=11;" value="Launcher link (see ../launcher/README.md): the launcher starts the app with LAUNCHER_URL set in the docker compose command&#39;s environment (never written to .env). Compose passes it to the UI backend, /api/app returns it, and the header shows [Switch app] only when it is set and the launcher answers. Standalone runs leave it empty: no link." vertex="1">
+                    <mxGeometry height="110" width="440" x="40" y="570" as="geometry"/>
                 </mxCell>
                 <mxCell id="p5_e1" edge="1" parent="1" source="p5_browser" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="p5_nginx">
                     <mxGeometry relative="1" as="geometry"/>
@@ -292,11 +295,11 @@
         </mxGraphModel>
     </diagram>
     <diagram name="6 Traffic Intersection Agent" id="zhKjMR44UX3nT2LDj4E-">
-        <mxGraphModel dx="1814" dy="851" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="820" math="0" shadow="0">
+        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1300" pageHeight="820" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="p6_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Header (shared): App switcher [Traffic Intersection Agent v] | Health pills: MQTT • VLM (OVMS) • Scenescape • metrics-manager | Theme toggle" vertex="1">
+                <mxCell id="p6_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Header (shared): App name: Traffic Intersection Agent | [Switch app] (only when started from the launcher) | Health pills: MQTT • VLM (OVMS) • Scenescape • metrics-manager | Theme toggle" vertex="1">
                     <mxGeometry height="56" width="1280" as="geometry"/>
                 </mxCell>
                 <mxCell id="p6_sidebar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Sidebar (shared)&#xa;&#xa;• Overview&#xa;• [AI Insights]  &lt;- active (agent-only)&#xa;• Live Streams&#xa;• Events &amp; Alerts&#xa;• Pipelines&#xa;• System Performance&#xa;• Settings (VLM model, weather)&#xa;&#xa;External: Scenescape UI, API docs (/docs)" vertex="1">
@@ -333,11 +336,11 @@
         </mxGraphModel>
     </diagram>
     <diagram name="7 Events and Alerts" id="LqJ9fU8Huo8zRRJByh8m">
-        <mxGraphModel dx="1864" dy="875" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="820" math="0" shadow="0">
+        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1300" pageHeight="820" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="p8_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Header (shared): App switcher | Mode pill | Health pills | Theme toggle" vertex="1">
+                <mxCell id="p8_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Header (shared): App name | [Switch app] (only when started from the launcher) | Mode pill | Health pills | Theme toggle" vertex="1">
                     <mxGeometry height="56" width="1280" as="geometry"/>
                 </mxCell>
                 <mxCell id="p8_sidebar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Sidebar (shared)&#xa;&#xa;• Overview&#xa;• Live Streams&#xa;• Analytics&#xa;• [Events &amp; Alerts]  &lt;- active&#xa;• Pipelines&#xa;• System Performance&#xa;• Settings&#xa;• Docs &amp; Help" vertex="1">

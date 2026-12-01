@@ -10,6 +10,11 @@ Metro AI Suite samples. This folder holds the **wireframes and design notes only
 has been scaffolded yet; the wireframes must be explicitly approved first (hard gate in the
 `unified-ui-ux-builder` skill).
 
+**Launcher:** a separate one-screen launcher starts one app at a time and sends the user to that
+app's UI. Its wireframes and user journey are in [launcher/README.md](./launcher/README.md).
+Current focus apps: Smart Parking, Crowd Control (new, placeholder), Loitering Detection and Smart
+Corridor; the other apps below are kept in the design for later.
+
 ## Goals
 
 - Same look and feel across all apps (shared shell, design tokens, components).
@@ -37,7 +42,7 @@ has been scaffolded yet; the wireframes must be explicitly approved first (hard 
 
 | # | Page | Image | Purpose |
 |---|---|---|---|
-| 1 | Shell + Overview | [image](./wireframes/images/1-shell-overview.png) | Shared shell: header (app switcher, mode pill, health pills, theme toggle), sidebar (same items for every app, app-specific Analytics; Events & Alerts hidden for apps without events), four stat cards (the fourth is Alerts with top-3 event-type chips, or a KPI for apps without alerts), live stream grid, live event feed with event-type chips, CPU/iGPU/NPU strip, pipelines table. Also shows the Docs & Help modal (QR code) and the shared filter bar (time range, refresh, per-app filters). |
+| 1 | Shell + Overview | [image](./wireframes/images/1-shell-overview.png) | Shared shell: header (app name, a **Switch app** link to the launcher shown only when the app was started from it, mode pill, health pills, theme toggle), sidebar (same items for every app, app-specific Analytics; Events & Alerts hidden for apps without events), four stat cards (the fourth is Alerts with top-3 event-type chips, or a KPI for apps without alerts), live stream grid, live event feed with event-type chips, CPU/iGPU/NPU strip, pipelines table. Also shows the Docs & Help modal (QR code) and the shared filter bar (time range, refresh, per-app filters). |
 | 2 | System Performance | [image](./wireframes/images/2-system-performance.png) | Replaces the identical Grafana "System Performance" dashboard: CPU / iGPU / NPU gauges, usage, temperature, frequency, power and memory charts, pipeline-to-device attribution. For Smart Corridor it also has a node selector (parent and child machines) and a per-node status strip. |
 | 3 | Pipelines | [image](./wireframes/images/3-pipelines.png) | Replaces CLI/curl steps: per-pipeline source, model and device (CPU/GPU/NPU), start/stop, zone drawing, resource impact, stack health, read-only log viewer. |
 | 4 | App-specific analytics | [image](./wireframes/images/4-app-analytics.png) | Per-app aggregates, live state, maps and trends (parking zones and occupancy, loiter table, intersection lanes, live jaywalking counts and VRU map, corridor lane charts, tolling stats and charts, digital twin scene state). Event lists are not here: each app shows a "latest events" strip linking to Events & Alerts (Digital Twin: a prominent latest-alerts panel). |
@@ -102,6 +107,8 @@ has been scaffolded yet; the wireframes must be explicitly approved first (hard 
 - **Health pills:** small coloured badges in the header showing whether each backend service
   (DLSPS, MQTT, Prometheus, ...) is up.
 - **Theme toggle:** button switching between light and dark mode (required by the skill).
+- **Switch app:** header link that opens the launcher. Shown only when the launcher started the app
+  (it passes `LAUNCHER_URL`); hidden when the app runs standalone.
 - **Event feed:** a live-updating list of events (time, source, event type, status) without page
   refresh.
 - **Event-type chips:** small filter buttons, one per event type of the current app, each with a
@@ -117,7 +124,9 @@ has been scaffolded yet; the wireframes must be explicitly approved first (hard 
   and hardware identity; Prometheus for history.
 - A small shared backend (generalised from `metro-vision-ai-app-recipe/console-addon`) adds what
   is missing: MQTT-to-SSE bridge (Mosquitto has no WebSocket listener), InfluxDB proxy with
-  server-side token, zone drawing, health, logs, stack control, digital twin metrics adapter.
+  server-side token, zone drawing, health, logs, digital twin metrics adapter. Starting and
+  stopping a whole app is the launcher's job (see [launcher/README.md](./launcher/README.md)), so
+  the app UI backend needs no Docker socket.
 - In every Scenescape flow nginx serves Scenescape at `/`, so the unified UI mounts at a
   sub-path (for example `/suite/`).
 
@@ -147,9 +156,10 @@ has been scaffolded yet; the wireframes must be explicitly approved first (hard 
    congestion but displays only reappearance and wrong-way. Include the other four?
 7. **Intersection geomap.** It has no component in the skill's library. Embed the Grafana panel
    temporarily, or approve a deviation to add a map component?
-8. **Stack control from the UI.** Start/stop of the whole stack needs docker-socket access from a
-   container, which is security-sensitive. Approve, or limit the UI to pipeline control plus
-   read-only status and logs?
+8. **Stack control from the UI.** Resolved by the launcher: whole-app start/stop is done by the
+   launcher's host service (runs as the user, fixed allow-list of actions, no Docker socket in a
+   container). The app UI only controls pipelines through the pipeline server's REST API and shows
+   read-only status and logs. Confirm this split.
 9. **Location of this package.** It is in `metro-ai-suite/unified-ui/`. Keep it, or move it
    (the skill suggests `<ui-dir>/../wireframes/` once the UI location is chosen)?
 

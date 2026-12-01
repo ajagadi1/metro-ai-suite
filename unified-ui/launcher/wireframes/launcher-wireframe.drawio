@@ -1,0 +1,253 @@
+<mxfile host="65bd71144e">
+    <diagram name="1 Launcher home" id="launcher-home">
+        <mxGraphModel dx="1203" dy="499" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="800" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="p1_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Header: [logo] Metro Vision AI Suite - Launcher   |   Theme toggle (light / dark)" vertex="1">
+                    <mxGeometry height="56" width="1280" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_strip" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" value="Compute (live, from the launcher&#39;s metrics-manager; shows n/a when a device is missing)" vertex="1">
+                    <mxGeometry height="84" width="1200" x="40" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_cpu" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" value="Gauge: CPU 34%  |  Intel Core Ultra 7 255H" vertex="1">
+                    <mxGeometry height="48" width="376" x="56" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_gpu" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" value="Gauge: iGPU 61%  |  Intel Graphics" vertex="1">
+                    <mxGeometry height="48" width="376" x="452" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_npu" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" value="Gauge: NPU 12%  |  Intel NPU" vertex="1">
+                    <mxGeometry height="48" width="376" x="848" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_intro" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=12;align=left;" value="Choose an app. Only one app runs at a time; starting another stops the current one." vertex="1">
+                    <mxGeometry height="28" width="1200" x="40" y="166" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" value="" vertex="1">
+                    <mxGeometry height="250" width="590" x="40" y="204" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c1_t" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=1;align=left;" value="Smart Parking" vertex="1">
+                    <mxGeometry height="28" width="380" x="56" y="216" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c1_s" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Status: Ready" vertex="1">
+                    <mxGeometry height="28" width="160" x="454" y="216" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c1_d" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=11;align=left;verticalAlign=top;" value="Automated parking space monitoring: zone occupancy from live video." vertex="1">
+                    <mxGeometry height="40" width="558" x="56" y="252" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c1_v" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Variant:   ( ) Standalone     (o) With Scenescape" vertex="1">
+                    <mxGeometry height="32" width="360" x="56" y="304" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c1_b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cfcfcf;strokeColor=#666666;fontSize=12;fontStyle=1;" value="Button: Launch" vertex="1">
+                    <mxGeometry height="40" width="160" x="56" y="396" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#bbbbbb;dashed=1;fontSize=11;" value="" vertex="1">
+                    <mxGeometry height="250" width="590" x="650" y="204" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c2_t" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=1;align=left;" value="Crowd Control" vertex="1">
+                    <mxGeometry height="28" width="380" x="666" y="216" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c2_s" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#999999;fontSize=11;" value="Status: Coming soon" vertex="1">
+                    <mxGeometry height="28" width="160" x="1064" y="216" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c2_d" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=11;align=left;verticalAlign=top;" value="Crowd density and counting. Placeholder card: the app is being built separately and will be added here when it exists." vertex="1">
+                    <mxGeometry height="40" width="558" x="666" y="252" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c2_b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#f5f5f5;strokeColor=#bbbbbb;fontSize=12;fontColor=#999999;" value="Button: Launch (disabled)" vertex="1">
+                    <mxGeometry height="40" width="200" x="666" y="396" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=11;" value="" vertex="1">
+                    <mxGeometry height="250" width="590" x="40" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c3_t" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=1;align=left;" value="Loitering Detection" vertex="1">
+                    <mxGeometry height="28" width="380" x="56" y="482" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c3_s" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Status: Running" vertex="1">
+                    <mxGeometry height="28" width="160" x="454" y="482" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c3_d" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=11;align=left;verticalAlign=top;" value="Detects people staying too long in a zone: live video and a loiter table." vertex="1">
+                    <mxGeometry height="40" width="558" x="56" y="518" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c3_v" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Variant:   (o) Standard     ( ) With Console UI   (locked while running)" vertex="1">
+                    <mxGeometry height="32" width="440" x="56" y="570" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c3_b1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cfcfcf;strokeColor=#666666;fontSize=12;fontStyle=1;" value="Button: Open app" vertex="1">
+                    <mxGeometry height="40" width="160" x="56" y="662" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c3_b2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="Button: Stop" vertex="1">
+                    <mxGeometry height="32" width="100" x="232" y="666" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=11;" value="" vertex="1">
+                    <mxGeometry height="250" width="590" x="650" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c4_t" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=14;fontStyle=1;align=left;" value="Smart Corridor" vertex="1">
+                    <mxGeometry height="28" width="380" x="666" y="482" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c4_s" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="Status: Preparing 60%" vertex="1">
+                    <mxGeometry height="28" width="160" x="1064" y="482" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c4_d" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=11;align=left;verticalAlign=top;" value="Vehicle flow and events along a corridor of intersections (single node)." vertex="1">
+                    <mxGeometry height="40" width="558" x="666" y="518" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c4_p" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;align=left;spacingLeft=8;" value="Progress bar 60%  -  Downloading models and videos" vertex="1">
+                    <mxGeometry height="32" width="400" x="666" y="570" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_c4_b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cfcfcf;strokeColor=#666666;fontSize=11;fontStyle=1;" value="Button: Launch (starts as soon as ready)" vertex="1">
+                    <mxGeometry height="40" width="260" x="666" y="662" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1_note" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" value="NOTE: one screen, no forms or settings. One click on Launch. Card states: Preparing -&gt; Ready -&gt; Starting -&gt; Running (Failed and Coming soon: page 3). The variant switch appears only on Parking and Loitering. Launching while another app runs asks one confirmation (page 2). Theme toggle and status colours are the shared ones from the unified UI." vertex="1">
+                    <mxGeometry height="56" width="1200" x="40" y="734" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="2 Switching apps" id="launcher-switch">
+        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1300" pageHeight="800" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="p2_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=12;fontStyle=1;align=left;spacingLeft=8;" value="Switching from Loitering Detection (running) to Smart Corridor: three steps on the same launcher screen" vertex="1">
+                    <mxGeometry height="48" width="1280" as="geometry"/>
+                </mxCell>
+                <mxCell id="p2_a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;" value="1. Click Launch on Smart Corridor" vertex="1">
+                    <mxGeometry height="520" width="380" x="40" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="p2_a_bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#bbbbbb;fontSize=10;fontColor=#777777;verticalAlign=top;spacingTop=8;" value="Launcher home (dimmed): Smart Parking [Ready], Crowd Control [Coming soon], Loitering Detection [Running], Smart Corridor [Ready]" vertex="1">
+                    <mxGeometry height="460" width="348" x="56" y="112" as="geometry"/>
+                </mxCell>
+                <mxCell id="p2_a_modal" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="Modal (the only confirmation in the launcher)&#xa;&#xa;Stop Loitering Detection and start Smart Corridor?&#xa;&#xa;Loitering Detection will be stopped and its data deleted.&#xa;&#xa;[Button: Cancel]       [Button: Continue]" vertex="1">
+                    <mxGeometry height="230" width="316" x="72" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="p2_b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;" value="2. Starting (same card, plain words)" vertex="1">
+                    <mxGeometry height="520" width="380" x="450" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="p2_b_card" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=11;align=left;verticalAlign=top;spacingLeft=10;spacingTop=10;" value="Smart Corridor     Status: Starting&#xa;&#xa;Done:  Stopping Loitering Detection&#xa;Now:    Starting services...&#xa;Next:   Almost ready&#xa;&#xa;Progress bar (about 50%)&#xa;&#xa;[Button: Cancel]  (returns to Ready, nothing left half-running)" vertex="1">
+                    <mxGeometry height="250" width="348" x="466" y="112" as="geometry"/>
+                </mxCell>
+                <mxCell id="p2_b_other" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#bbbbbb;dashed=1;fontSize=10;fontColor=#555555;" value="Other cards: Launch disabled until this finishes (one operation at a time). Loitering Detection shows Stopping, then Ready." vertex="1">
+                    <mxGeometry height="190" width="348" x="466" y="382" as="geometry"/>
+                </mxCell>
+                <mxCell id="p2_c" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;fontStyle=1;verticalAlign=top;spacingTop=6;" value="3. Ready: click Open app" vertex="1">
+                    <mxGeometry height="520" width="380" x="860" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="p2_c_card" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=11;align=left;verticalAlign=top;spacingLeft=10;spacingTop=10;" value="Smart Corridor     Status: Running&#xa;&#xa;[Button: Open app]   [Button: Stop]&#xa;&#xa;Not opened automatically (browsers block tabs opened without a click). The card turns Running, Open app is the prominent button and the page title changes to &#39;Smart Corridor is ready&#39;. Open app opens the app in a new tab." vertex="1">
+                    <mxGeometry height="170" width="348" x="876" y="112" as="geometry"/>
+                </mxCell>
+                <mxCell id="p2_c_cert" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#fff9e5;strokeColor=#d6b656;fontSize=10;" value="First time only: after clicking Open app, a one-time notice that the app uses a self-signed certificate (continue in the browser)." vertex="1">
+                    <mxGeometry height="60" width="348" x="876" y="298" as="geometry"/>
+                </mxCell>
+                <mxCell id="p2_c_app" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#999999;fontSize=10;" value="New tab (after clicking Open app): Smart Corridor unified UI&#xa;Header: Smart Corridor | [Switch app] (back to this launcher) | health pills | theme toggle&#xa;&#xa;[Switch app] appears only because the launcher started the app (see page 4)." vertex="1">
+                    <mxGeometry height="198" width="348" x="876" y="374" as="geometry"/>
+                </mxCell>
+                <mxCell id="p2_note" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" value="NOTE: Stop on a running card returns it to Ready. Cancel during start also returns to Ready. If the new app fails to start, the launcher leaves everything stopped and shows the failed state (page 3). Wording stays plain language: no terms like compose, container or volume." vertex="1">
+                    <mxGeometry height="60" width="1200" x="40" y="620" as="geometry"/>
+                </mxCell>
+                <mxCell id="p2_arrow1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=16;fontStyle=1;" value="&gt;&gt;" vertex="1">
+                    <mxGeometry height="40" width="30" x="420" y="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="p2_arrow2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontSize=16;fontStyle=1;" value="&gt;&gt;" vertex="1">
+                    <mxGeometry height="40" width="30" x="830" y="310" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="3 Card states and failure" id="launcher-states">
+        <mxGraphModel dx="1636" dy="678" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="800" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="p3_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=12;fontStyle=1;align=left;spacingLeft=8;" value="Every card state (one main action each) - reference" vertex="1">
+                    <mxGeometry height="48" width="1280" as="geometry"/>
+                </mxCell>
+                <mxCell id="p3_s1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=11;align=left;verticalAlign=top;spacingLeft=10;spacingTop=10;" value="Preparing&#xa;&#xa;Smart Corridor   [Status: Preparing 60%]&#xa;Progress bar - Downloading models and videos&#xa;&#xa;[Button: Launch] starts as soon as ready&#xa;(first run only, or after an app update)" vertex="1">
+                    <mxGeometry height="230" width="390" x="40" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="p3_s2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=11;align=left;verticalAlign=top;spacingLeft=10;spacingTop=10;" value="Ready&#xa;&#xa;Smart Parking   [Status: Ready]&#xa;Variant switch (Parking and Loitering only)&#xa;&#xa;[Button: Launch]&#xa;Everything is downloaded: start is quick" vertex="1">
+                    <mxGeometry height="230" width="390" x="445" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="p3_s3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=11;align=left;verticalAlign=top;spacingLeft=10;spacingTop=10;" value="Starting&#xa;&#xa;Smart Corridor   [Status: Starting]&#xa;Starting services... (plain words, progress bar)&#xa;&#xa;[Button: Cancel]&#xa;Other cards cannot be launched meanwhile" vertex="1">
+                    <mxGeometry height="230" width="390" x="850" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="p3_s4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=11;align=left;verticalAlign=top;spacingLeft=10;spacingTop=10;" value="Running&#xa;&#xa;Loitering Detection   [Status: Running]&#xa;Variant locked while running&#xa;&#xa;[Button: Open app]   [Button: Stop]&#xa;Also shown for apps started outside the launcher" vertex="1">
+                    <mxGeometry height="230" width="390" x="40" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="p3_s5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fbe5e5;strokeColor=#cc6666;fontSize=11;align=left;verticalAlign=top;spacingLeft=10;spacingTop=10;" value="Failed&#xa;&#xa;Smart Corridor   [Status: Failed]&#xa;&#39;Could not start Smart Corridor: not enough free disk space.&#39;&#xa;Nothing was left running.&#xa;&#xa;[Button: Retry]   [Link: Details]&#xa;Details = optional read-only log" vertex="1">
+                    <mxGeometry height="230" width="390" x="445" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="p3_s6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#fafafa;strokeColor=#bbbbbb;fontSize=11;align=left;verticalAlign=top;spacingLeft=10;spacingTop=10;" value="Coming soon&#xa;&#xa;Crowd Control   [Status: Coming soon]&#xa;Placeholder until the app exists&#xa;&#xa;[Button: Launch] disabled" vertex="1">
+                    <mxGeometry height="230" width="390" x="850" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="p3_note" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" value="NOTE: Failed = one sentence, system left cleanly stopped, Retry. Colours are the unified UI&#39;s: success green, warning amber, error red. If the launcher itself cannot reach Docker or the hardware metrics, it shows one banner at the top (for example &#39;Docker is not running&#39;) and the compute strip shows n/a." vertex="1">
+                    <mxGeometry height="64" width="1200" x="40" y="570" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="4 How it fits together" id="launcher-arch">
+        <mxGraphModel dx="1704" dy="706" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="760" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="p4_script" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="launcher.sh (terminal)&#xa;- one-time first-run steps (app-level prompts handled later)&#xa;- checks the launcher port is free&#xa;- starts the launcher&#39;s own metrics-manager&#xa;- starts the launcher host service&#xa;- prints the URL and opens the browser" vertex="1">
+                    <mxGeometry height="160" width="360" x="500" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_user" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;" value="User (browser)" vertex="1">
+                    <mxGeometry height="60" width="170" x="40" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_ui" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" value="Launcher UI&#xa;(one screen: cards + compute strip)" vertex="1">
+                    <mxGeometry height="60" width="200" x="250" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_svc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Launcher host service (runs as the user on the host, not in a container)&#xa;- fixed allow-list of actions only: prepare, launch, stop, status (no arbitrary commands)&#xa;- runs each app&#39;s install.sh and docker compose with LAUNCHER_URL in the command&#39;s environment (never written to .env)&#xa;- picks HOST_IP and device automatically&#xa;- status from containers and health URLs, so apps started from the command line show as Running&#xa;- one operation at a time; localhost only (token if remote)" vertex="1">
+                    <mxGeometry height="230" width="360" x="500" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_mm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" value="Launcher&#39;s own metrics-manager&#xa;publishes only :9090 on localhost (same version tag as the apps); live CPU / iGPU / NPU" vertex="1">
+                    <mxGeometry height="100" width="320" x="920" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_app" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" value="App stack (one at a time)&#xa;nginx, DL Streamer Pipeline Server, MQTT, Grafana/Node-RED (until ported), the app&#39;s own metrics-manager (no host ports), the app&#39;s unified UI + backend" vertex="1">
+                    <mxGeometry height="130" width="320" x="920" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_prep" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff9e5;strokeColor=#d6b656;fontSize=11;" value="Pre-setup (background, first run and after updates)&#xa;one app at a time, only while nothing runs: install.sh (models, videos), then docker compose pull. Cards show Preparing -&gt; Ready." vertex="1">
+                    <mxGeometry height="110" width="320" x="920" y="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_manifest" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff9e5;strokeColor=#d6b656;fontSize=11;" value="Launcher manifest (one entry per app)&#xa;name, one-line description, default variant, prepare / start / stop commands, health URL, landing URL. Adding an app = adding an entry. Crowd Control: placeholder entry." vertex="1">
+                    <mxGeometry height="110" width="360" x="500" y="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_appui" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#999999;fontSize=11;" value="App&#39;s unified UI (opened in a new tab)&#xa;Header: [Switch app] only when LAUNCHER_URL is set and the launcher answers; hidden when run standalone" vertex="1">
+                    <mxGeometry height="110" width="330" x="40" y="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_e1" edge="1" parent="1" source="p4_user" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="p4_ui" value="uses">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_e2" edge="1" parent="1" source="p4_ui" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="p4_svc" value="launch / stop / status">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_e3" edge="1" parent="1" source="p4_script" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="p4_svc" value="starts">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_e4" edge="1" parent="1" source="p4_script" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="p4_mm" value="starts">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_e5" edge="1" parent="1" source="p4_svc" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="p4_mm" value="reads usage">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_e6" edge="1" parent="1" source="p4_svc" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="p4_app" value="starts / stops">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_e7" edge="1" parent="1" source="p4_svc" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="p4_prep" value="prepares">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_e8" edge="1" parent="1" source="p4_svc" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="p4_manifest" value="reads">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_e9" edge="1" parent="1" source="p4_user" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="p4_appui" value="Open app">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_e10" edge="1" parent="1" source="p4_appui" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;" target="p4_ui" value="Switch app">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4_note" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" value="NOTE: the launcher is a separate small program (host service + one-screen UI). The apps keep working without it: started from the command line, they run exactly as today and show no Switch app link." vertex="1">
+                    <mxGeometry height="50" width="1200" x="40" y="650" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
