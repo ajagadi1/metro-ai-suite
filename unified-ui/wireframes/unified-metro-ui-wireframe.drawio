@@ -59,339 +59,307 @@
         </mxGraphModel>
     </diagram>
     <diagram name="2 System Performance" id="zB9zJ3VlH_NrdRWgGOsM">
-        <mxGraphModel dx="1280" dy="800" grid="1" gridSize="10" page="1" pageWidth="1300" pageHeight="820">
+        <mxGraphModel dx="1814" dy="851" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="820" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="p2_header" value="Header (shared): App switcher | Mode pill | Health pills | Theme toggle" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
-                    <mxGeometry x="0" y="0" width="1280" height="56" as="geometry"/>
+                <mxCell id="p2_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Header (shared): App switcher | Mode pill | Health pills | Theme toggle" vertex="1">
+                    <mxGeometry height="56" width="1280" as="geometry"/>
                 </mxCell>
-                <mxCell id="p2_sidebar" value="Sidebar (shared)&#xa;&#xa;• Overview&#xa;• Live Streams&#xa;• Analytics&#xa;• Events &amp; Alerts&#xa;• Pipelines&#xa;• [System Performance]  &lt;- active&#xa;• Settings" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="0" y="56" width="200" height="744" as="geometry"/>
+                <mxCell id="p2_sidebar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Sidebar (shared)&#xa;&#xa;• Overview&#xa;• Live Streams&#xa;• Analytics&#xa;• Events &amp; Alerts&#xa;• Pipelines&#xa;• [System Performance]  &lt;- active&#xa;• Settings" vertex="1">
+                    <mxGeometry height="744" width="200" y="56" as="geometry"/>
                 </mxCell>
-                <mxCell id="p2_toolbar" value="Toolbar: Time range [Live | 5m | 1h | 6h]   Refresh [1s v]   [Pause]   Host: edge-node-01   Export CSV" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="72" width="1048" height="40" as="geometry"/>
+                <mxCell id="p2_toolbar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Toolbar: Time range [Live | 5m | 1h | 6h]   Refresh [1s v]   [Pause]   Host: edge-node-01   Node: [All nodes | Parent | Child 1 | Child 2 | Child 3] (Smart Corridor only; node list from REMOTE_IP_n)   Export CSV" vertex="1">
+                    <mxGeometry height="40" width="1048" x="216" y="72" as="geometry"/>
                 </mxCell>
-                <mxCell id="p2_g1" value="Card: Intel CPU (SKU/model from hw_cpu_info)&#xa;Gauge 34%  |  Temp 52C  |  Freq 3.1GHz" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="128" width="336" height="90" as="geometry"/>
+                <mxCell id="p2_g1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" value="Card: Intel CPU (SKU/model from hw_cpu_info)&#xa;Gauge 34%  |  Temp 52C  |  Freq 3.1GHz" vertex="1">
+                    <mxGeometry height="90" width="336" x="216" y="128" as="geometry"/>
                 </mxCell>
-                <mxCell id="p2_g2" value="Card: Intel iGPU (hw_gpu_info)&#xa;Gauge 61%  |  Temp 58C  |  Power 14W" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="572" y="128" width="336" height="90" as="geometry"/>
+                <mxCell id="p2_g2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" value="Card: Intel iGPU (hw_gpu_info)&#xa;Gauge 61%  |  Temp 58C  |  Power 14W" vertex="1">
+                    <mxGeometry height="90" width="336" x="572" y="128" as="geometry"/>
                 </mxCell>
-                <mxCell id="p2_g3" value="Card: Intel NPU (hw_npu_info)&#xa;Gauge 12%  |  Mem 410MB  |  Power 2W" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="928" y="128" width="336" height="90" as="geometry"/>
+                <mxCell id="p2_g3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" value="Card: Intel NPU (hw_npu_info)&#xa;Gauge 12%  |  Mem 410MB  |  Power 2W" vertex="1">
+                    <mxGeometry height="90" width="336" x="928" y="128" as="geometry"/>
                 </mxCell>
-                <mxCell id="p2_tabs" value="Tabs: [All] [CPU] [iGPU] [NPU]   (All = 3 columns below; tabs = one device, larger charts)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="234" width="1048" height="32" as="geometry"/>
+                <mxCell id="p2_tabs" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Tabs: [All] [CPU] [iGPU] [NPU]   (All = 3 columns below; tabs = one device, larger charts)" vertex="1">
+                    <mxGeometry height="32" width="1048" x="216" y="234" as="geometry"/>
                 </mxCell>
-                <mxCell id="p2_cpu1" value="Chart: CPU Usage %" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="282" width="336" height="110" as="geometry"/>
+                <mxCell id="p2_cpu1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" value="Chart: CPU Usage %" vertex="1">
+                    <mxGeometry height="110" width="336" x="216" y="282" as="geometry"/>
                 </mxCell>
-                <mxCell id="p2_cpu2" value="Chart: CPU Temp / Frequency" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="404" width="336" height="110" as="geometry"/>
+                <mxCell id="p2_cpu2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" value="Chart: CPU Temp / Frequency" vertex="1">
+                    <mxGeometry height="110" width="336" x="216" y="404" as="geometry"/>
                 </mxCell>
-                <mxCell id="p2_cpu3" value="Chart: System Memory %" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="526" width="336" height="110" as="geometry"/>
+                <mxCell id="p2_cpu3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" value="Chart: System Memory %" vertex="1">
+                    <mxGeometry height="110" width="336" x="216" y="526" as="geometry"/>
                 </mxCell>
-                <mxCell id="p2_gpu1" value="Chart: iGPU Usage % (per engine)" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="572" y="282" width="336" height="110" as="geometry"/>
+                <mxCell id="p2_gpu1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" value="Chart: iGPU Usage % (per engine)" vertex="1">
+                    <mxGeometry height="110" width="336" x="572" y="282" as="geometry"/>
                 </mxCell>
-                <mxCell id="p2_gpu2" value="Chart: iGPU Temp / Power / Freq" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="572" y="404" width="336" height="110" as="geometry"/>
+                <mxCell id="p2_gpu2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" value="Chart: iGPU Temp / Power / Freq" vertex="1">
+                    <mxGeometry height="110" width="336" x="572" y="404" as="geometry"/>
                 </mxCell>
-                <mxCell id="p2_gpu3" value="Chart: iGPU Memory used / total" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="572" y="526" width="336" height="110" as="geometry"/>
+                <mxCell id="p2_gpu3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" value="Chart: iGPU Memory used / total" vertex="1">
+                    <mxGeometry height="110" width="336" x="572" y="526" as="geometry"/>
                 </mxCell>
-                <mxCell id="p2_npu1" value="Chart: NPU Usage %" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="928" y="282" width="336" height="110" as="geometry"/>
+                <mxCell id="p2_npu1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" value="Chart: NPU Usage %" vertex="1">
+                    <mxGeometry height="110" width="336" x="928" y="282" as="geometry"/>
                 </mxCell>
-                <mxCell id="p2_npu2" value="Chart: NPU Temp / Power / Freq" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="928" y="404" width="336" height="110" as="geometry"/>
+                <mxCell id="p2_npu2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" value="Chart: NPU Temp / Power / Freq" vertex="1">
+                    <mxGeometry height="110" width="336" x="928" y="404" as="geometry"/>
                 </mxCell>
-                <mxCell id="p2_npu3" value="Card: NPU Memory (MB)" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="928" y="526" width="336" height="110" as="geometry"/>
+                <mxCell id="p2_npu3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" value="Card: NPU Memory (MB)" vertex="1">
+                    <mxGeometry height="110" width="336" x="928" y="526" as="geometry"/>
                 </mxCell>
-                <mxCell id="p2_attr" value="Table (NEW vs Grafana): Which pipeline runs on which device  |  Pipeline | Model | Device | FPS | Latency   (links a load spike to a pipeline; needs pipeline metadata from DLSPS)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="652" width="1048" height="132" as="geometry"/>
+                <mxCell id="p2_attr" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Table (NEW vs Grafana): Which pipeline runs on which device  |  Pipeline | Model | Device | FPS | Latency   (links a load spike to a pipeline; needs pipeline metadata from DLSPS)" vertex="1">
+                    <mxGeometry height="64" width="1048" x="216" y="652" as="geometry"/>
+                </mxCell>
+                <mxCell id="p2_nodes" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;dashed=1;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Strip (Smart Corridor only, shown when 'All nodes' is selected): one chip per node  |  [Parent: Online  CPU 41% iGPU 55% NPU 8%]  [Child 1: Online ...]  [Child 2: Online ...]  [Child 3: Status: Unreachable, last seen 2 min ago]   Click a chip = select that node. Needs each child to expose metrics (open point). Scene-linking status stays in Scenescape UI (link in sidebar)." vertex="1">
+                    <mxGeometry height="64" width="1048" x="216" y="724" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram name="3 Pipelines (no command line)" id="uZVliS_OAvkwxJhShb-S">
-        <mxGraphModel dx="1280" dy="800" grid="1" gridSize="10" page="1" pageWidth="1300" pageHeight="820">
+        <mxGraphModel dx="1814" dy="851" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="820" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="p3_header" value="Header (shared)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
-                    <mxGeometry x="0" y="0" width="1280" height="56" as="geometry"/>
+                <mxCell id="p3_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Header (shared)" vertex="1">
+                    <mxGeometry height="56" width="1280" as="geometry"/>
                 </mxCell>
-                <mxCell id="p3_sidebar" value="Sidebar (shared)&#xa;&#xa;• Overview&#xa;• Live Streams&#xa;• Analytics&#xa;• Events &amp; Alerts&#xa;• [Pipelines]  &lt;- active&#xa;• System Performance&#xa;• Settings" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="0" y="56" width="200" height="744" as="geometry"/>
+                <mxCell id="p3_sidebar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Sidebar (shared)&#xa;&#xa;• Overview&#xa;• Live Streams&#xa;• Analytics&#xa;• Events &amp; Alerts&#xa;• [Pipelines]  &lt;- active&#xa;• System Performance&#xa;• Settings" vertex="1">
+                    <mxGeometry height="744" width="200" y="56" as="geometry"/>
                 </mxCell>
-                <mxCell id="p3_rail" value="Config rail (per pipeline card)&#xa;&#xa;Input: Number of pipelines [3]&#xa;&#xa;Card: Pipeline 1&#xa;  Input: Source [file / RTSP / camera v]&#xa;  Input: Model [yolo11s v]&#xa;  Input: Device [CPU | GPU | NPU]&#xa;  Input: Threshold / params&#xa;  Button: Start   Button: Stop&#xa;&#xa;Card: Pipeline 2 (collapsed)&#xa;Card: Pipeline 3 (collapsed)&#xa;&#xa;Card: Zone / ROI&#xa;  Toggle: Draw zone on video&#xa;  Radio: Rectangle / Polygon&#xa;  Button: Apply to live pipelines" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="72" width="340" height="560" as="geometry"/>
+                <mxCell id="p3_rail" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Config rail (per pipeline card)&#xa;&#xa;Input: Number of pipelines [3]&#xa;&#xa;Card: Pipeline 1&#xa;  Input: Source [file / RTSP / camera v]&#xa;  Input: Model [yolo11s v]&#xa;  Input: Device [CPU | GPU | NPU]&#xa;  Input: Threshold / params&#xa;  Button: Start   Button: Stop&#xa;&#xa;Card: Pipeline 2 (collapsed)&#xa;Card: Pipeline 3 (collapsed)&#xa;&#xa;Card: Zone / ROI&#xa;  Toggle: Draw zone on video&#xa;  Radio: Rectangle / Polygon&#xa;  Button: Apply to live pipelines" vertex="1">
+                    <mxGeometry height="560" width="340" x="216" y="72" as="geometry"/>
                 </mxCell>
-                <mxCell id="p3_live" value="Live: Selected pipeline video (WebRTC) with bbox overlay + zone drawing canvas" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="572" y="72" width="460" height="300" as="geometry"/>
+                <mxCell id="p3_live" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#999999;fontSize=11;" value="Live: Selected pipeline video (WebRTC) with bbox overlay + zone drawing canvas" vertex="1">
+                    <mxGeometry height="300" width="460" x="572" y="72" as="geometry"/>
                 </mxCell>
-                <mxCell id="p3_impact" value="Card: Resource impact (live)&#xa;CPU 34% | iGPU 61% | NPU 12%&#xa;Chart: sparkline since pipeline start&#xa;Hint: &#39;Moving model to NPU frees ~25% iGPU&#39;" style="rounded=1;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="1048" y="72" width="216" height="300" as="geometry"/>
+                <mxCell id="p3_impact" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Card: Resource impact (live)&#xa;CPU 34% | iGPU 61% | NPU 12%&#xa;Chart: sparkline since pipeline start&#xa;Hint: &#39;Moving model to NPU frees ~25% iGPU&#39;" vertex="1">
+                    <mxGeometry height="300" width="216" x="1048" y="72" as="geometry"/>
                 </mxCell>
-                <mxCell id="p3_events" value="Table: Live events from this pipeline  |  Time | Event | Details" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="572" y="388" width="692" height="244" as="geometry"/>
+                <mxCell id="p3_events" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Table: Live events from this pipeline  |  Time | Event | Details" vertex="1">
+                    <mxGeometry height="244" width="692" x="572" y="388" as="geometry"/>
                 </mxCell>
-                <mxCell id="p3_setup" value="Card (replaces install.sh / sample_start.sh / sample_stop.sh / curl):&#xa;Stack control: [Start all] [Stop all] [Restart]    Service health: dlstreamer-pipeline-server OK | mediamtx OK | broker OK | grafana OK | node-red OK | prometheus OK | metrics-manager OK&#xa;Read-only log viewer (tail of selected service) instead of a terminal   |   Model/video upload   |   Device capability check (CPU / iGPU / NPU detected?)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff9e5;strokeColor=#d6b656;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="648" width="1048" height="136" as="geometry"/>
+                <mxCell id="p3_setup" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff9e5;strokeColor=#d6b656;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Card (replaces install.sh / sample_start.sh / sample_stop.sh / curl):&#xa;Stack control: [Start all] [Stop all] [Restart]    Service health: dlstreamer-pipeline-server OK | mediamtx OK | broker OK | grafana OK | node-red OK | prometheus OK | metrics-manager OK&#xa;Read-only log viewer (tail of selected service) instead of a terminal   |   Model/video upload   |   Device capability check (CPU / iGPU / NPU detected?)" vertex="1">
+                    <mxGeometry height="136" width="1048" x="216" y="648" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram name="4 App-specific Analytics variants" id="H7-dhIdpCxOCxONed6Kg">
-        <mxGraphModel dx="1280" dy="700" grid="1" gridSize="10" page="1" pageWidth="1300" pageHeight="720">
+        <mxGraphModel dx="1459" dy="685" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="720" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="p4_f1" value="Smart Parking (Scenescape / standalone)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;fontStyle=1;verticalAlign=top;" vertex="1" parent="1">
-                    <mxGeometry x="20" y="20" width="400" height="310" as="geometry"/>
+                <mxCell id="p4_f1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;fontStyle=1;verticalAlign=top;" value="Smart Parking (Scenescape / standalone)" vertex="1">
+                    <mxGeometry height="310" width="400" x="20" y="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f1a" value="Card x4: Zone 1..4  [Status: Free/Occupied] + dwell" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="35" y="55" width="370" height="70" as="geometry"/>
+                <mxCell id="p4_f1a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" value="Card x4: Zone 1..4  [Status: Free/Occupied] + dwell" vertex="1">
+                    <mxGeometry height="70" width="370" x="35" y="55" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f1b" value="Live: parking lot view (zones overlay)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="35" y="135" width="180" height="90" as="geometry"/>
+                <mxCell id="p4_f1b" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#999999;fontSize=10;" value="Live: parking lot view (zones overlay)" vertex="1">
+                    <mxGeometry height="90" width="180" x="35" y="135" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f1c" value="Chart: Occupancy over time" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="225" y="135" width="180" height="90" as="geometry"/>
+                <mxCell id="p4_f1c" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=10;" value="Chart: Occupancy over time" vertex="1">
+                    <mxGeometry height="90" width="180" x="225" y="135" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f1d" value="Table: Occupancy status  | Zone | State | Since" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="35" y="235" width="370" height="85" as="geometry"/>
+                <mxCell id="p4_f1d" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" value="Table: Occupancy status  | Zone | State | Since" vertex="1">
+                    <mxGeometry height="85" width="370" x="35" y="235" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f2" value="Loitering Detection (console + non-console)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;fontStyle=1;verticalAlign=top;" vertex="1" parent="1">
-                    <mxGeometry x="440" y="20" width="400" height="310" as="geometry"/>
+                <mxCell id="p4_f2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;fontStyle=1;verticalAlign=top;" value="Loitering Detection (console + non-console)" vertex="1">
+                    <mxGeometry height="310" width="400" x="440" y="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f2a" value="Live: stream tiles (1-8) with loiter outline + zone ROI" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="455" y="55" width="370" height="130" as="geometry"/>
+                <mxCell id="p4_f2a" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#999999;fontSize=10;" value="Live: stream tiles (1-8) with loiter outline + zone ROI" vertex="1">
+                    <mxGeometry height="130" width="370" x="455" y="55" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f2b" value="Table: Loiter table, all streams  | Stream | Track ID | Dwell time | Status   (exception: live state snapshot, not a log; stays here)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="455" y="195" width="370" height="125" as="geometry"/>
+                <mxCell id="p4_f2b" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" value="Table: Loiter table, all streams  | Stream | Track ID | Dwell time | Status   (exception: live state snapshot, not a log; stays here)" vertex="1">
+                    <mxGeometry height="125" width="370" x="455" y="195" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f3" value="Smart Intersection" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;fontStyle=1;verticalAlign=top;" vertex="1" parent="1">
-                    <mxGeometry x="860" y="20" width="400" height="310" as="geometry"/>
+                <mxCell id="p4_f3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;fontStyle=1;verticalAlign=top;" value="Smart Intersection" vertex="1">
+                    <mxGeometry height="310" width="400" x="860" y="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f3a" value="Map: Active VRU location (geomap)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="875" y="55" width="180" height="130" as="geometry"/>
+                <mxCell id="p4_f3a" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#999999;fontSize=10;" value="Map: Active VRU location (geomap)" vertex="1">
+                    <mxGeometry height="130" width="180" x="875" y="55" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f3b" value="Cards: Crosswalk / jaywalk LIVE counts (N, S, E, W). Count of pedestrians now in no-ped zone = &#39;jaywalking now&#39;. Event log of these = derived by backend (not in data today) - see Events &amp; Alerts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="1065" y="55" width="180" height="130" as="geometry"/>
+                <mxCell id="p4_f3b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" value="Cards: Crosswalk / jaywalk LIVE counts (N, S, E, W). Count of pedestrians now in no-ped zone = &#39;jaywalking now&#39;. Event log of these = derived by backend (not in data today) - see Events &amp; Alerts" vertex="1">
+                    <mxGeometry height="130" width="180" x="1065" y="55" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f3c" value="Chart: Vehicle count per lane (bar) + Gauge: dwell time per lane   [grouped by direction]" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="875" y="195" width="370" height="125" as="geometry"/>
+                <mxCell id="p4_f3c" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=10;" value="Chart: Vehicle count per lane (bar) + Gauge: dwell time per lane   [grouped by direction]" vertex="1">
+                    <mxGeometry height="125" width="370" x="875" y="195" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f4" value="Smart Corridor" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;fontStyle=1;verticalAlign=top;" vertex="1" parent="1">
-                    <mxGeometry x="20" y="350" width="400" height="310" as="geometry"/>
+                <mxCell id="p4_f4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;fontStyle=1;verticalAlign=top;" value="Smart Corridor" vertex="1">
+                    <mxGeometry height="310" width="400" x="20" y="350" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f4a" value="Chart: Vehicles through each lane (period picker) + Gauge: dwell by lane" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="35" y="385" width="370" height="100" as="geometry"/>
+                <mxCell id="p4_f4a" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=10;" value="Chart: Vehicles through each lane (period picker) + Gauge: dwell by lane" vertex="1">
+                    <mxGeometry height="100" width="370" x="35" y="385" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f4b" value="Strip: Latest events (last 3) per type, with counts  [Link: Open Events &amp; Alerts -&gt; wrong way, reappearance with snapshots]. Full tables and detail drawer live on Events &amp; Alerts. (Dashboard also defines unused variables for collision / stall / near-miss / congestion - not displayed today, confirm if wanted.) Filter: intersection" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="35" y="495" width="370" height="155" as="geometry"/>
+                <mxCell id="p4_f4b" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" value="Strip: Latest events (last 3) per type, with counts  [Link: Open Events &amp; Alerts -&gt; wrong way, reappearance with snapshots]. Full tables and detail drawer live on Events &amp; Alerts. (Dashboard also defines unused variables for collision / stall / near-miss / congestion - not displayed today, confirm if wanted.) Filter: intersection" vertex="1">
+                    <mxGeometry height="155" width="370" x="35" y="495" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f5" value="Smart Tolling" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;fontStyle=1;verticalAlign=top;" vertex="1" parent="1">
-                    <mxGeometry x="440" y="350" width="400" height="310" as="geometry"/>
+                <mxCell id="p4_f5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;fontStyle=1;verticalAlign=top;" value="Smart Tolling" vertex="1">
+                    <mxGeometry height="310" width="400" x="440" y="350" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f5a" value="StatCards x8: Total vehicles | Last 1h | Plates | Avg speed | Avg dwell | Heavy (3+ axles) | Speed violations | Avg axles" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="455" y="385" width="370" height="70" as="geometry"/>
+                <mxCell id="p4_f5a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" value="StatCards x8: Total vehicles | Last 1h | Plates | Avg speed | Avg dwell | Heavy (3+ axles) | Speed violations | Avg axles" vertex="1">
+                    <mxGeometry height="70" width="370" x="455" y="385" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f5b" value="Chart: Traffic trend / 30 min   |   Chart: Axle count + axle-wise toll revenue" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="455" y="465" width="370" height="80" as="geometry"/>
+                <mxCell id="p4_f5b" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=10;" value="Chart: Traffic trend / 30 min   |   Chart: Axle count + axle-wise toll revenue" vertex="1">
+                    <mxGeometry height="80" width="370" x="455" y="465" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f5c" value="Card: Toll summary by vehicle class / axle count (aggregates). Latest vehicle events strip + [Link: Events &amp; Alerts -&gt; vehicle events, history, snapshot drawer]. Filters: scene, region" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="455" y="555" width="370" height="95" as="geometry"/>
+                <mxCell id="p4_f5c" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" value="Card: Toll summary by vehicle class / axle count (aggregates). Latest vehicle events strip + [Link: Events &amp; Alerts -&gt; vehicle events, history, snapshot drawer]. Filters: scene, region" vertex="1">
+                    <mxGeometry height="95" width="370" x="455" y="555" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f6" value="Smart Building Digital Twin" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;fontStyle=1;verticalAlign=top;" vertex="1" parent="1">
-                    <mxGeometry x="860" y="350" width="400" height="310" as="geometry"/>
+                <mxCell id="p4_f6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;fontStyle=1;verticalAlign=top;" value="Smart Building Digital Twin" vertex="1">
+                    <mxGeometry height="310" width="400" x="860" y="350" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f6a" value="Live: 7-camera grid (snapshots)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="875" y="385" width="180" height="100" as="geometry"/>
+                <mxCell id="p4_f6a" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#999999;fontSize=10;" value="Live: 7-camera grid (snapshots)" vertex="1">
+                    <mxGeometry height="100" width="180" x="875" y="385" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f6b" value="Cards: Object counts | Door states | Region occupancy (SSE scene-state)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="1065" y="385" width="180" height="100" as="geometry"/>
+                <mxCell id="p4_f6b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" value="Cards: Object counts | Door states | Region occupancy (SSE scene-state)" vertex="1">
+                    <mxGeometry height="100" width="180" x="1065" y="385" as="geometry"/>
                 </mxCell>
-                <mxCell id="p4_f6c" value="Panel (prominent, exception): Latest narrator alerts (last 5, severity pills, evidence thumbnails)  [Link: Open full log in Events &amp; Alerts]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="875" y="495" width="370" height="155" as="geometry"/>
+                <mxCell id="p4_f6c" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;" value="Panel (prominent, exception): Latest narrator alerts (last 5, severity pills, evidence thumbnails)  [Link: Open full log in Events &amp; Alerts]" vertex="1">
+                    <mxGeometry height="155" width="370" x="875" y="495" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram name="5 Architecture" id="pv3uMOrHCA6Ulf5X8fRe">
-        <mxGraphModel dx="1280" dy="700" grid="1" gridSize="10" page="1" pageWidth="1300" pageHeight="720">
+        <mxGraphModel dx="1290" dy="606" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="720" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="p5_browser" value="Browser (Unified UI SPA, React)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;" vertex="1" parent="1">
-                    <mxGeometry x="40" y="280" width="170" height="70" as="geometry"/>
+                <mxCell id="p5_browser" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;" value="Browser (Unified UI SPA, React)" vertex="1">
+                    <mxGeometry height="70" width="170" x="40" y="280" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_nginx" value="nginx reverse proxy (existing)&#xa;/  -&gt; Unified UI&#xa;/api -&gt; UI backend&#xa;/grafana /nodered /prometheus /scenescape (kept)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="270" y="260" width="210" height="110" as="geometry"/>
+                <mxCell id="p5_nginx" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;" value="nginx reverse proxy (existing)&#xa;/  -&gt; Unified UI&#xa;/api -&gt; UI backend&#xa;/grafana /nodered /prometheus /scenescape (kept)" vertex="1">
+                    <mxGeometry height="110" width="210" x="270" y="260" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_bff" value="UI backend (generalised from console-addon Flask app)&#xa;• /api/app (app manifest: name, nav, panels)&#xa;• /api/metrics + SSE /stream/metrics (CPU/iGPU/NPU)&#xa;• /api/pipelines start/stop, /api/zone&#xa;• /api/events (MQTT -&gt; SSE), /api/health&#xa;• WHEP proxy (video)&#xa;• Stack control (compose wrapper)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;spacingLeft=6;" vertex="1" parent="1">
-                    <mxGeometry x="540" y="230" width="290" height="170" as="geometry"/>
+                <mxCell id="p5_bff" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;spacingLeft=6;" value="UI backend (generalised from console-addon Flask app)&#xa;• /api/app (app manifest: name, nav, panels)&#xa;• /api/metrics + SSE /stream/metrics (CPU/iGPU/NPU)&#xa;• /api/pipelines start/stop, /api/zone&#xa;• /api/events (MQTT -&gt; SSE), /api/health&#xa;• WHEP proxy (video)&#xa;• Stack control (compose wrapper)" vertex="1">
+                    <mxGeometry height="170" width="290" x="540" y="230" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_prom" value="Prometheus  &lt;- metrics-manager (qmmd, :9273/:9274)  &lt;- otel-collector" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="900" y="60" width="330" height="70" as="geometry"/>
+                <mxCell id="p5_prom" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" value="Prometheus  &lt;- metrics-manager (qmmd, :9273/:9274)  &lt;- otel-collector" vertex="1">
+                    <mxGeometry height="70" width="330" x="900" y="60" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_dlsps" value="DL Streamer Pipeline Server (REST + WebRTC via mediamtx)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="900" y="170" width="330" height="60" as="geometry"/>
+                <mxCell id="p5_dlsps" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" value="DL Streamer Pipeline Server (REST + WebRTC via mediamtx)" vertex="1">
+                    <mxGeometry height="60" width="330" x="900" y="170" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_mqtt" value="Mosquitto MQTT (analytics events)  +  Node-RED" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="900" y="270" width="330" height="60" as="geometry"/>
+                <mxCell id="p5_mqtt" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" value="Mosquitto MQTT (analytics events)  +  Node-RED" vertex="1">
+                    <mxGeometry height="60" width="330" x="900" y="270" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_ss" value="Scenescape (optional: parking / intersection / twin)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="900" y="370" width="330" height="60" as="geometry"/>
+                <mxCell id="p5_ss" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" value="Scenescape (optional: parking / intersection / twin)" vertex="1">
+                    <mxGeometry height="60" width="330" x="900" y="370" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_twin" value="Digital Twin adapter: its own telemetry (xpu_smi_bridge / system_telemetry.py) normalised to the same /api/metrics schema  (or add metrics-manager + Prometheus to its compose)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="900" y="470" width="330" height="80" as="geometry"/>
+                <mxCell id="p5_twin" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="Digital Twin adapter: its own telemetry (xpu_smi_bridge / system_telemetry.py) normalised to the same /api/metrics schema  (or add metrics-manager + Prometheus to its compose)" vertex="1">
+                    <mxGeometry height="80" width="330" x="900" y="470" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_graf" value="Grafana (kept, advanced / deep-dive; deep-linked from UI)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#999999;dashed=1;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="540" y="470" width="290" height="60" as="geometry"/>
+                <mxCell id="p5_graf" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#999999;dashed=1;fontSize=11;" value="Grafana (kept, advanced / deep-dive; deep-linked from UI)" vertex="1">
+                    <mxGeometry height="60" width="290" x="540" y="470" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_manifest" value="Per-app manifest (apps/*.json): nav items, which panels, Scenescape on/off, console on/off, Prometheus/MQTT topic bindings. Selected by SAMPLE_APP" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff9e5;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="40" y="470" width="440" height="80" as="geometry"/>
+                <mxCell id="p5_manifest" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff9e5;strokeColor=#d6b656;fontSize=11;" value="Per-app manifest (apps/*.json): nav items, which panels, Scenescape on/off, console on/off, Prometheus/MQTT topic bindings. Selected by SAMPLE_APP" vertex="1">
+                    <mxGeometry height="80" width="440" x="40" y="470" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_mm" value="NEW FINDING: metrics-manager exposes its own API (:9090  /api/v1/capabilities, /metrics/stream SSE, /health) - used by the Traffic Intersection Agent. Backend can use it for live CPU/iGPU/NPU push + hardware identity; Prometheus only for history" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="540" y="560" width="690" height="70" as="geometry"/>
+                <mxCell id="p5_mm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="NEW FINDING: metrics-manager exposes its own API (:9090  /api/v1/capabilities, /metrics/stream SSE, /health) - used by the Traffic Intersection Agent. Backend can use it for live CPU/iGPU/NPU push + hardware identity; Prometheus only for history" vertex="1">
+                    <mxGeometry height="70" width="690" x="540" y="560" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_e1" style="edgeStyle=orthogonalEdgeStyle;html=1;" edge="1" parent="1" source="p5_browser" target="p5_nginx">
+                <mxCell id="p5_e1" edge="1" parent="1" source="p5_browser" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="p5_nginx">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_e2" style="edgeStyle=orthogonalEdgeStyle;html=1;" edge="1" parent="1" source="p5_nginx" target="p5_bff">
+                <mxCell id="p5_e2" edge="1" parent="1" source="p5_nginx" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="p5_bff">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_e3" style="edgeStyle=orthogonalEdgeStyle;html=1;" edge="1" parent="1" source="p5_bff" target="p5_prom">
+                <mxCell id="p5_e3" edge="1" parent="1" source="p5_bff" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="p5_prom">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_e4" style="edgeStyle=orthogonalEdgeStyle;html=1;" edge="1" parent="1" source="p5_bff" target="p5_dlsps">
+                <mxCell id="p5_e4" edge="1" parent="1" source="p5_bff" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="p5_dlsps">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_e5" style="edgeStyle=orthogonalEdgeStyle;html=1;" edge="1" parent="1" source="p5_bff" target="p5_mqtt">
+                <mxCell id="p5_e5" edge="1" parent="1" source="p5_bff" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="p5_mqtt">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_e6" style="edgeStyle=orthogonalEdgeStyle;html=1;" edge="1" parent="1" source="p5_bff" target="p5_ss">
+                <mxCell id="p5_e6" edge="1" parent="1" source="p5_bff" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="p5_ss">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_e7" style="edgeStyle=orthogonalEdgeStyle;html=1;" edge="1" parent="1" source="p5_bff" target="p5_twin">
+                <mxCell id="p5_e7" edge="1" parent="1" source="p5_bff" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="p5_twin">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="p5_e8" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;" edge="1" parent="1" source="p5_nginx" target="p5_graf">
+                <mxCell id="p5_e8" edge="1" parent="1" source="p5_nginx" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;" target="p5_graf">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram name="6 Traffic Intersection Agent" id="zhKjMR44UX3nT2LDj4E-">
-        <mxGraphModel dx="1280" dy="800" grid="1" gridSize="10" page="1" pageWidth="1300" pageHeight="820">
+        <mxGraphModel dx="1814" dy="851" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="820" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="p6_header" value="Header (shared): App switcher [Traffic Intersection Agent v] | Health pills: MQTT • VLM (OVMS) • Scenescape • metrics-manager | Theme toggle" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
-                    <mxGeometry x="0" y="0" width="1280" height="56" as="geometry"/>
+                <mxCell id="p6_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Header (shared): App switcher [Traffic Intersection Agent v] | Health pills: MQTT • VLM (OVMS) • Scenescape • metrics-manager | Theme toggle" vertex="1">
+                    <mxGeometry height="56" width="1280" as="geometry"/>
                 </mxCell>
-                <mxCell id="p6_sidebar" value="Sidebar (shared)&#xa;&#xa;• Overview&#xa;• [AI Insights]  &lt;- active (agent-only)&#xa;• Live Streams&#xa;• Events &amp; Alerts&#xa;• Pipelines&#xa;• System Performance&#xa;• Settings (VLM model, weather)&#xa;&#xa;External: Scenescape UI, API docs (/docs)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="0" y="56" width="200" height="744" as="geometry"/>
+                <mxCell id="p6_sidebar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Sidebar (shared)&#xa;&#xa;• Overview&#xa;• [AI Insights]  &lt;- active (agent-only)&#xa;• Live Streams&#xa;• Events &amp; Alerts&#xa;• Pipelines&#xa;• System Performance&#xa;• Settings (VLM model, weather)&#xa;&#xa;External: Scenescape UI, API docs (/docs)" vertex="1">
+                    <mxGeometry height="744" width="200" y="56" as="geometry"/>
                 </mxCell>
-                <mxCell id="p6_cams" value="Live: Intersection camera gallery (latest images per direction N / S / E / W, timestamped)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="72" width="500" height="300" as="geometry"/>
+                <mxCell id="p6_cams" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#999999;fontSize=11;" value="Live: Intersection camera gallery (latest images per direction N / S / E / W, timestamped)" vertex="1">
+                    <mxGeometry height="300" width="500" x="216" y="72" as="geometry"/>
                 </mxCell>
-                <mxCell id="p6_traffic" value="Card: Traffic density per direction&#xa;N  12 [Status: HIGH]&#xa;S   6 [Status: NORMAL]&#xa;E   9 [Status: MODERATE]&#xa;W   3 [Status: NORMAL]&#xa;Chart: sliding-window trend (sustained traffic)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="732" y="72" width="270" height="300" as="geometry"/>
+                <mxCell id="p6_traffic" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Card: Traffic density per direction&#xa;N  12 [Status: HIGH]&#xa;S   6 [Status: NORMAL]&#xa;E   9 [Status: MODERATE]&#xa;W   3 [Status: NORMAL]&#xa;Chart: sliding-window trend (sustained traffic)" vertex="1">
+                    <mxGeometry height="300" width="270" x="732" y="72" as="geometry"/>
                 </mxCell>
-                <mxCell id="p6_weather" value="Card: Weather&#xa;Temp | Wind speed/dir | Conditions | Visibility" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="1018" y="72" width="246" height="300" as="geometry"/>
+                <mxCell id="p6_weather" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Card: Weather&#xa;Temp | Wind speed/dir | Conditions | Visibility" vertex="1">
+                    <mxGeometry height="300" width="246" x="1018" y="72" as="geometry"/>
                 </mxCell>
-                <mxCell id="p6_vlm" value="Card: VLM traffic summary &amp; driving suggestions&#xa;(text from /api/v1/traffic/current, updated via WebSocket)&#xa;Badge: model name + device  |  Status: analysing / idle  |  Latency" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="388" width="620" height="130" as="geometry"/>
+                <mxCell id="p6_vlm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Card: VLM traffic summary &amp; driving suggestions&#xa;(text from /api/v1/traffic/current, updated via WebSocket)&#xa;Badge: model name + device  |  Status: analysing / idle  |  Latency" vertex="1">
+                    <mxGeometry height="130" width="620" x="216" y="388" as="geometry"/>
                 </mxCell>
-                <mxCell id="p6_alerts" value="Table: Alerts  |  Time | Severity [Status pill] | Direction | Message" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="852" y="388" width="412" height="130" as="geometry"/>
+                <mxCell id="p6_alerts" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Table: Alerts  |  Time | Severity [Status pill] | Direction | Message" vertex="1">
+                    <mxGeometry height="130" width="412" x="852" y="388" as="geometry"/>
                 </mxCell>
-                <mxCell id="p6_hw" value="Cards: Hardware identity (CPU model/cores/RAM | iGPU | NPU) from metrics-manager capabilities" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="534" width="1048" height="56" as="geometry"/>
+                <mxCell id="p6_hw" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" value="Cards: Hardware identity (CPU model/cores/RAM | iGPU | NPU) from metrics-manager capabilities" vertex="1">
+                    <mxGeometry height="56" width="1048" x="216" y="534" as="geometry"/>
                 </mxCell>
-                <mxCell id="p6_perf" value="Chart: CPU %  |  Chart: iGPU % (VLM runs here)  |  Chart: NPU %  -- live (SSE), same component as System Performance page, with VLM-inference marker" style="rounded=1;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="606" width="1048" height="110" as="geometry"/>
+                <mxCell id="p6_perf" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" value="Chart: CPU %  |  Chart: iGPU % (VLM runs here)  |  Chart: NPU %  -- live (SSE), same component as System Performance page, with VLM-inference marker" vertex="1">
+                    <mxGeometry height="110" width="1048" x="216" y="606" as="geometry"/>
                 </mxCell>
-                <mxCell id="p6_dbg" value="Panel (collapsible): Debug / raw JSON of last analysis (replaces Gradio debug toggle)   [Button: Refresh now]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#999999;dashed=1;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="732" width="1048" height="52" as="geometry"/>
+                <mxCell id="p6_dbg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#999999;dashed=1;fontSize=11;align=left;spacingLeft=8;" value="Panel (collapsible): Debug / raw JSON of last analysis (replaces Gradio debug toggle)   [Button: Refresh now]" vertex="1">
+                    <mxGeometry height="52" width="1048" x="216" y="732" as="geometry"/>
                 </mxCell>
-                <mxCell id="p6_note" value="NOTE: today&#39;s UI is Gradio (non-reference stack) -&gt; migration needed; uses MQTT, not Prometheus. Deploys via its own compose (docker/agent-compose.yaml, setup.sh --run), with TC / RI override variants" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="790" width="1048" height="28" as="geometry"/>
+                <mxCell id="p6_note" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" value="NOTE: today&#39;s UI is Gradio (non-reference stack) -&gt; migration needed; uses MQTT, not Prometheus. Deploys via its own compose (docker/agent-compose.yaml, setup.sh --run), with TC / RI override variants" vertex="1">
+                    <mxGeometry height="28" width="1048" x="216" y="790" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
-    <diagram name="7 Corridor nodes (multi-machine)" id="ihsJXl8AAUoghyS3Zw6b">
-        <mxGraphModel dx="1280" dy="800" grid="1" gridSize="10" page="1" pageWidth="1300" pageHeight="820">
+    <diagram name="7 Events and Alerts" id="LqJ9fU8Huo8zRRJByh8m">
+        <mxGraphModel dx="1864" dy="875" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="820" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="p7_header" value="Header (shared): App switcher [Smart Corridor v] | Node selector [All nodes | Parent | Child 1 | Child 2 | Child 3] | Health pills | Theme toggle" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
-                    <mxGeometry x="0" y="0" width="1280" height="56" as="geometry"/>
+                <mxCell id="p8_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Header (shared): App switcher | Mode pill | Health pills | Theme toggle" vertex="1">
+                    <mxGeometry height="56" width="1280" as="geometry"/>
                 </mxCell>
-                <mxCell id="p7_sidebar" value="Sidebar (shared)&#xa;&#xa;• Overview&#xa;• Live Streams&#xa;• Analytics&#xa;• Events &amp; Alerts&#xa;• [Nodes]  &lt;- active (corridor-only)&#xa;• Pipelines&#xa;• System Performance (per node)&#xa;• Settings&#xa;&#xa;External: Scenescape UI (link child scenes)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="0" y="56" width="200" height="744" as="geometry"/>
+                <mxCell id="p8_sidebar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Sidebar (shared)&#xa;&#xa;• Overview&#xa;• Live Streams&#xa;• Analytics&#xa;• [Events &amp; Alerts]  &lt;- active&#xa;• Pipelines&#xa;• System Performance&#xa;• Settings&#xa;• Docs &amp; Help" vertex="1">
+                    <mxGeometry height="764" width="200" y="56" as="geometry"/>
                 </mxCell>
-                <mxCell id="p7_parent" value="Card: PARENT node (this machine)&#xa;Status: Online | IP | Scenes: 1&#xa;CPU 41% | iGPU 55% | NPU 8%" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="72" width="1048" height="100" as="geometry"/>
+                <mxCell id="p8_filter" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" value="Filter bar (shared): Time range [Live | 5m | 1h | 6h | 24h]   Refresh [5s]   Source/stream [All v]   Severity [All v] (only if the app defines severity)   [Button: Export CSV]" vertex="1">
+                    <mxGeometry height="40" width="1048" x="216" y="72" as="geometry"/>
                 </mxCell>
-                <mxCell id="p7_c1" value="Card: CHILD 1 (Intersection-01)&#xa;Status: Online&#xa;CPU 38% | iGPU 60% | NPU 5%&#xa;[Button: Open child UI]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="188" width="336" height="150" as="geometry"/>
+                <mxCell id="p8_chips" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Event-type filter chips (generated from the app manifest, each with a live count; multi-select):&#xa;[All 7]  [Wrong way 3 - Status: high]  [Reappearance 4 - Status: info]  [+ more types if the app defines them]" vertex="1">
+                    <mxGeometry height="70" width="1048" x="216" y="128" as="geometry"/>
                 </mxCell>
-                <mxCell id="p7_c2" value="Card: CHILD 2 (Intersection-02)&#xa;Status: Online&#xa;CPU 44% | iGPU 52% | NPU 7%&#xa;[Button: Open child UI]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="572" y="188" width="336" height="150" as="geometry"/>
+                <mxCell id="p8_trend" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" value="Chart: Events over time, stacked by event type (same colours as chips)" vertex="1">
+                    <mxGeometry height="150" width="1048" x="216" y="214" as="geometry"/>
                 </mxCell>
-                <mxCell id="p7_c3" value="Card: CHILD 3 (Intersection-03)&#xa;Status: Unreachable&#xa;(last seen 2 min ago)&#xa;[Button: Retry]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fbe5e5;strokeColor=#cc6666;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="928" y="188" width="336" height="150" as="geometry"/>
+                <mxCell id="p8_table" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Table: Events  |  Time | Source / stream | Event type | Severity [Status pill, if any] | Key detail (plate, speed, dwell, zone) | Snapshot thumbnail&#xa;(rows stream in via SSE; click row = detail drawer)" vertex="1">
+                    <mxGeometry height="404" width="700" x="216" y="380" as="geometry"/>
                 </mxCell>
-                <mxCell id="p7_chart" value="Chart: iGPU / CPU / NPU utilisation per node (multi-series line, node legend toggles)" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="354" width="1048" height="200" as="geometry"/>
+                <mxCell id="p8_drawer" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" value="Drawer (opens on row click): Large snapshot / video clip | Event type + severity | Time, source | All fields of the event | [Button: Jump to live stream]" vertex="1">
+                    <mxGeometry height="404" width="332" x="932" y="380" as="geometry"/>
                 </mxCell>
-                <mxCell id="p7_table" value="Table: Child scene linking  |  Child scene name | Remote child ID (UUID) | Hostname/IP | Linked? [Status]   -- read-only; [Button: Open Scenescape to link] (linking stays in Scenescape UI)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="570" width="1048" height="130" as="geometry"/>
-                </mxCell>
-                <mxCell id="p7_note" value="NOTE: node list comes from REMOTE_IP_n in .env (read by backend). Requires each child to expose metrics (open item). Adding/removing nodes stays a CLI/.env step." style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="716" width="1048" height="50" as="geometry"/>
-                </mxCell>
-            </root>
-        </mxGraphModel>
-    </diagram>
-    <diagram name="8 Events and Alerts" id="LqJ9fU8Huo8zRRJByh8m">
-        <mxGraphModel dx="1280" dy="800" grid="1" gridSize="10" page="1" pageWidth="1300" pageHeight="820">
-            <root>
-                <mxCell id="0"/>
-                <mxCell id="1" parent="0"/>
-                <mxCell id="p8_header" value="Header (shared): App switcher | Mode pill | Health pills | Theme toggle" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e0e0;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
-                    <mxGeometry x="0" y="0" width="1280" height="56" as="geometry"/>
-                </mxCell>
-                <mxCell id="p8_sidebar" value="Sidebar (shared)&#xa;&#xa;• Overview&#xa;• Live Streams&#xa;• Analytics&#xa;• [Events &amp; Alerts]  &lt;- active&#xa;• Pipelines&#xa;• System Performance&#xa;• Settings&#xa;• Docs &amp; Help" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="0" y="56" width="200" height="764" as="geometry"/>
-                </mxCell>
-                <mxCell id="p8_filter" value="Filter bar (shared): Time range [Live | 5m | 1h | 6h | 24h]   Refresh [5s]   Source/stream [All v]   Severity [All v] (only if the app defines severity)   [Button: Export CSV]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="72" width="1048" height="40" as="geometry"/>
-                </mxCell>
-                <mxCell id="p8_chips" value="Event-type filter chips (generated from the app manifest, each with a live count; multi-select):&#xa;[All 7]  [Wrong way 3 - Status: high]  [Reappearance 4 - Status: info]  [+ more types if the app defines them]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="128" width="1048" height="70" as="geometry"/>
-                </mxCell>
-                <mxCell id="p8_trend" value="Chart: Events over time, stacked by event type (same colours as chips)" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#dbe7f7;strokeColor=#999999;fontSize=11;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="214" width="1048" height="150" as="geometry"/>
-                </mxCell>
-                <mxCell id="p8_table" value="Table: Events  |  Time | Source / stream | Event type | Severity [Status pill, if any] | Key detail (plate, speed, dwell, zone) | Snapshot thumbnail&#xa;(rows stream in via SSE; click row = detail drawer)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="380" width="700" height="404" as="geometry"/>
-                </mxCell>
-                <mxCell id="p8_drawer" value="Drawer (opens on row click): Large snapshot / video clip | Event type + severity | Time, source | All fields of the event | [Button: Jump to live stream]" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;" vertex="1" parent="1">
-                    <mxGeometry x="932" y="380" width="332" height="404" as="geometry"/>
-                </mxCell>
-                <mxCell id="p8_note" value="NOTE: Event types come from the per-app manifest: label, optional severity, &#39;counts toward Overview Alerts card&#39; flag. Examples: corridor = wrong way, reappearance; tolling = speed violation, heavy vehicle; DT = badge switch, possible fall, luggage abandoned/stolen...; agent = VLM alerts (with severity); intersection = jaywalking events (phase 2: derived by backend from region counts; no event rows exist in data today); loitering = loiter started/ended (phase 2, derived; the live loiter table stays in Analytics); parking = none, page hidden from sidebar and card slot 4 shows a KPI. RULE: event lists live here; Analytics keeps aggregates, state, maps, trends + a &#39;latest events&#39; strip." style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
-                    <mxGeometry x="216" y="792" width="1048" height="28" as="geometry"/>
+                <mxCell id="p8_note" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" value="NOTE: Event types come from the per-app manifest: label, optional severity, &#39;counts toward Overview Alerts card&#39; flag. Examples: corridor = wrong way, reappearance; tolling = speed violation, heavy vehicle; DT = badge switch, possible fall, luggage abandoned/stolen...; agent = VLM alerts (with severity); intersection = jaywalking events (phase 2: derived by backend from region counts; no event rows exist in data today); loitering = loiter started/ended (phase 2, derived; the live loiter table stays in Analytics); parking = none, page hidden from sidebar and card slot 4 shows a KPI. RULE: event lists live here; Analytics keeps aggregates, state, maps, trends + a &#39;latest events&#39; strip." vertex="1">
+                    <mxGeometry height="28" width="1048" x="216" y="792" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>

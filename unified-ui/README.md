@@ -31,20 +31,19 @@ has been scaffolded yet; the wireframes must be explicitly approved first (hard 
 ## Wireframes
 
 - Editable source: [wireframes/unified-metro-ui-wireframe.drawio](./wireframes/unified-metro-ui-wireframe.drawio)
-  (8 pages; open in draw.io desktop, https://app.diagrams.net, or the VS Code Draw.io extension).
+  (7 pages; open in draw.io desktop, https://app.diagrams.net, or the VS Code Draw.io extension).
 - Images in [wireframes/images/](./wireframes/images) are approximate previews rendered outside
   draw.io; the `.drawio` file is the source of truth. Update the `.drawio` first, then the images.
 
 | # | Page | Image | Purpose |
 |---|---|---|---|
 | 1 | Shell + Overview | [image](./wireframes/images/1-shell-overview.png) | Shared shell: header (app switcher, mode pill, health pills, theme toggle), sidebar (same items for every app, app-specific Analytics; Events & Alerts hidden for apps without events), four stat cards (the fourth is Alerts with top-3 event-type chips, or a KPI for apps without alerts), live stream grid, live event feed with event-type chips, CPU/iGPU/NPU strip, pipelines table. Also shows the Docs & Help modal (QR code) and the shared filter bar (time range, refresh, per-app filters). |
-| 2 | System Performance | [image](./wireframes/images/2-system-performance.png) | Replaces the identical Grafana "System Performance" dashboard: CPU / iGPU / NPU gauges, usage, temperature, frequency, power and memory charts, pipeline-to-device attribution. |
+| 2 | System Performance | [image](./wireframes/images/2-system-performance.png) | Replaces the identical Grafana "System Performance" dashboard: CPU / iGPU / NPU gauges, usage, temperature, frequency, power and memory charts, pipeline-to-device attribution. For Smart Corridor it also has a node selector (parent and child machines) and a per-node status strip. |
 | 3 | Pipelines | [image](./wireframes/images/3-pipelines.png) | Replaces CLI/curl steps: per-pipeline source, model and device (CPU/GPU/NPU), start/stop, zone drawing, resource impact, stack health, read-only log viewer. |
 | 4 | App-specific analytics | [image](./wireframes/images/4-app-analytics.png) | Per-app aggregates, live state, maps and trends (parking zones and occupancy, loiter table, intersection lanes, live jaywalking counts and VRU map, corridor lane charts, tolling stats and charts, digital twin scene state). Event lists are not here: each app shows a "latest events" strip linking to Events & Alerts (Digital Twin: a prominent latest-alerts panel). |
 | 5 | Architecture | [image](./wireframes/images/5-architecture.png) | Browser -> nginx -> UI backend -> Prometheus / metrics-manager / pipeline server / MQTT / InfluxDB / Scenescape; per-app manifest. |
 | 6 | Traffic Intersection Agent | [image](./wireframes/images/6-traffic-intersection-agent.png) | "AI Insights" page replacing the Gradio UI: camera gallery, per-direction density, weather, VLM summary, alerts. |
-| 7 | Corridor nodes | [image](./wireframes/images/7-corridor-nodes.png) | Parent/child node status, per-node metrics, scene-linking status (linking itself stays in Scenescape UI). |
-| 8 | Events & Alerts | [image](./wireframes/images/8-events-alerts.png) | Full event view: time/source/severity filters, event-type chips with live counts, stacked trend chart, event table, detail drawer with snapshot. |
+| 7 | Events & Alerts | [image](./wireframes/images/7-events-alerts.png) | Full event view: time/source/severity filters, event-type chips with live counts, stacked trend chart, event table, detail drawer with snapshot. |
 
 ## Key design decisions
 
@@ -88,6 +87,10 @@ has been scaffolded yet; the wireframes must be explicitly approved first (hard 
   exposes the same UIs behind the same nginx paths. It only changes how services run (Kata
   container with resource limits for the pipeline server, plus a DNS relay), so the unified UI
   is the same; only its connectivity needs validating there.
+- **Smart Corridor multi-machine:** no separate Nodes page in phase 1. A node selector and a
+  per-node status strip live on System Performance, shown for Corridor only. Showing whether
+  each child scene is linked in the parent's Scenescape is an optional phase 2 item (the
+  linking itself stays in Scenescape UI).
 - **Agent UI migration (Gradio to unified UI) is approved.**
 
 ## Glossary of wireframe terms
@@ -130,7 +133,7 @@ has been scaffolded yet; the wireframes must be explicitly approved first (hard 
 
 ### Decisions needed from you
 
-1. **Wireframe approval.** Approve the 8 pages, or list changes. The skill requires explicit
+1. **Wireframe approval.** Approve the 7 pages, or list changes. The skill requires explicit
    approval before any UI code is scaffolded.
 2. **UI stack.** Confirm stack A (React + Redux Toolkit + Tailwind v4 + Radix/shadcn), which was
    recommended, or choose B (plain CSS) or C (vanilla JS).
@@ -157,7 +160,8 @@ has been scaffolded yet; the wireframes must be explicitly approved first (hard 
 - Draw the stream-grid rules (adaptive grid, paging above about 8 streams, device badge for
   CPU/GPU/NPU variants) in the wireframe. They are only described in this README today.
 - Check whether Scenescape's own event output can supply intersection and loitering events.
-- Corridor child nodes must expose metrics for the per-node view (not verified).
+- Corridor child nodes must expose metrics for the node selector and per-node strip (not
+  verified); decide later whether a separate Nodes page is worth adding.
 - Digital twin has no metrics-manager or Prometheus; needs an adapter or compose change.
 - Review Node-RED flows for user-visible features and alert logic (not reviewed).
 - Trusted Compute: validate on a real deployment that the UI backend can reach services through
