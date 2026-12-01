@@ -58,7 +58,23 @@ has been scaffolded yet; the wireframes must be explicitly approved first (hard 
   adapts and shows CPU/GPU/NPU variants as a device badge on one stream, not as extra tiles.
 - **External tools** (Scenescape, Node-RED, InfluxDB, Prometheus) are links, shown only when the
   app has them. They are not rebuilt.
+- **Trusted Compute needs no separate UI.** The Smart Intersection Trusted Compute deployment
+  exposes the same UIs behind the same nginx paths. It only changes how services run (Kata
+  container with resource limits for the pipeline server, plus a DNS relay), so the unified UI
+  is the same; only its connectivity needs validating there.
 - **Agent UI migration (Gradio to unified UI) is approved.**
+
+## Glossary of wireframe terms
+
+- **Shared shell:** the frame around every page (header bar and left sidebar). Identical in all
+  apps; only the page content changes.
+- **Stat card:** a small box showing one headline number with a label (for example "Active
+  pipelines 3/4").
+- **Health pills:** small coloured badges in the header showing whether each backend service
+  (DLSPS, MQTT, Prometheus, ...) is up.
+- **Theme toggle:** button switching between light and dark mode (required by the skill).
+- **Event feed:** a live-updating list of events (time, source, event, status) without page
+  refresh.
 
 ## Data sources and backend
 
@@ -92,3 +108,6 @@ has been scaffolded yet; the wireframes must be explicitly approved first (hard 
   deviation.
 - Stack control from a container (docker socket) is security-sensitive and needs sign-off.
 - Node-RED flows were not reviewed for user-visible features.
+- Trusted Compute: validate on a real deployment that the UI backend can reach services through
+  the DNS relay, that live CPU/iGPU/NPU metrics work with the isolated pipeline server, and that
+  the backend itself can run there. The agent's own Trusted Compute overlays were not reviewed.
