@@ -114,6 +114,7 @@ class Camera:
         self.stream_ok = False
         self.next_stream_check = 0.0
         self.retry_at = 0.0
+        self.wake = threading.Event()  # set by on_row() so a recording starts without waiting for TICK_SEC
 
     def on_row(self, row):
         key = (row.get("Track ID"), row.get("Zone"))
@@ -131,6 +132,8 @@ class Camera:
                 self.active[key] = info
                 if self.history is not None:
                     self.history[key] = info
+                if self.session is None:
+                    self.wake.set()
             info["seen_wall"], info["seen_mono"] = now_wall, now_mono
             info["max_dwell"] = max(info["max_dwell"], round(dwell, 1))
 
@@ -254,8 +257,10 @@ def _tick_loop(cam_ref):
             cam.tick()
         except Exception:
             log.exception("%s: tick failed", cam.sensor_id)
+        wake = cam.wake
         del cam
-        time.sleep(TICK_SEC)
+        wake.wait(TICK_SEC)
+        wake.clear()
 
 
 def _load_config(raw):
