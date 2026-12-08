@@ -37,6 +37,7 @@ MODEL_TYPE="vlm"
 DEVICE="CPU"
 PRECISION="int8"
 MODEL=""
+TIMEOUT_SECONDS="1800"
 
 EPHEMERAL_SCRIPT_URL="${MODEL_DOWNLOAD_EPHEMERAL_SCRIPT_URL:-https://raw.githubusercontent.com/open-edge-platform/edge-ai-libraries/main/microservices/model-download/scripts/get_model.sh}"
 # Tag for the ephemeral intel/model-download container. Kept separate from the
@@ -123,6 +124,7 @@ Optional:
   --type <vlm|vision>               Model type (default: ${MODEL_TYPE})
   --weight-format <int4|int8|fp16> Quantization for VLM OpenVINO conversion (default: ${PRECISION})
   --device <CPU|GPU|NPU[,..]>      Target device(s) for VLM OpenVINO conversion (default: ${DEVICE})
+  --timeout <seconds>              Max time for each download run (default: ${TIMEOUT_SECONDS}, 0 disables timeout)
   -h, --help                       Show this help
 
 Examples:
@@ -139,6 +141,8 @@ while [[ $# -gt 0 ]]; do
     --device=*)           DEVICE="${1#*=}"; shift ;;
     --type)               MODEL_TYPE="${2:-}"; shift 2 ;;
     --weight-format)      PRECISION="${2:-}"; shift 2 ;;
+    --timeout)            TIMEOUT_SECONDS="${2:-}"; shift 2 ;;
+    --timeout=*)          TIMEOUT_SECONDS="${1#*=}"; shift ;;
     -h|--help)            usage; exit 0 ;;
     *) err "Unknown option: $1"; usage; exit 1 ;;
   esac
@@ -155,8 +159,18 @@ if [[ "${PRECISION}" != "int4" && "${PRECISION}" != "int8" && "${PRECISION}" != 
   exit 1
 fi
 
+if [[ ! "${TIMEOUT_SECONDS}" =~ ^[0-9]+$ ]]; then
+  err "Invalid --timeout value: ${TIMEOUT_SECONDS}. Use a non-negative integer number of seconds."
+  exit 1
+fi
+
 if ! command -v curl >/dev/null 2>&1; then
   err "Required command not found: curl"
+  exit 1
+fi
+
+if [[ "${TIMEOUT_SECONDS}" != "0" ]] && ! command -v timeout >/dev/null 2>&1; then
+  err "Required command not found: timeout (install coreutils), or set --timeout 0 to disable timeout."
   exit 1
 fi
 
@@ -208,6 +222,11 @@ fi
 
 log "Downloading ${MODEL_TYPE} model '${MODEL}' with the ephemeral model-download container."
 log "Models will be stored under: ${FINAL_DIR}"
+if [[ "${TIMEOUT_SECONDS}" == "0" ]]; then
+  log "Timeout is disabled for external download runs."
+else
+  log "Timeout per external download run: ${TIMEOUT_SECONDS}s"
+fi
 
 EPHEMERAL_SCRIPT=$(curl -fsSL "${EPHEMERAL_SCRIPT_URL}") || {
   err "Failed to download ephemeral script from: ${EPHEMERAL_SCRIPT_URL}"
@@ -216,7 +235,44 @@ EPHEMERAL_SCRIPT=$(curl -fsSL "${EPHEMERAL_SCRIPT_URL}") || {
 }
 
 EPHEMERAL_SCRIPT_FILE="$(mktemp -t lvc-get-model-XXXXXX.sh)"
-trap 'rm -f "${EPHEMERAL_SCRIPT_FILE}"' EXIT
+
+# Set to the final target dir only while its old contents have been wiped but
+# the new ones haven't finished moving in; cleared once the relocation completes.
+IN_PROGRESS_TARGET_DIR=""
+
+cleanup_on_exit() {
+  local exit_code=$?
+  rm -f "${EPHEMERAL_SCRIPT_FILE}"
+  # On error/interrupt, remove the staging dir so a partial download isn't left behind.
+  if [[ ${exit_code} -ne 0 ]]; then
+    warn "Download interrupted or failed; cleaning up staging directory: ${MODEL_DOWNLOAD_PATH}"
+    rm -rf "${MODEL_DOWNLOAD_PATH}"
+    if [[ -n "${IN_PROGRESS_TARGET_DIR}" ]]; then
+      warn "Removing partially-relocated model directory: ${IN_PROGRESS_TARGET_DIR}"
+      rm -rf "${IN_PROGRESS_TARGET_DIR}"
+    fi
+  fi
+}
+
+# INT/TERM need their own handler: $? at signal time doesn't reflect the
+# interruption, and a trap without an explicit exit would let the script
+# resume instead of actually stopping on Ctrl-C.
+handle_interrupt() {
+  local sig="$1"
+  trap - EXIT INT TERM
+  warn "Received ${sig}; aborting and cleaning up staging directory: ${MODEL_DOWNLOAD_PATH}"
+  rm -f "${EPHEMERAL_SCRIPT_FILE}"
+  rm -rf "${MODEL_DOWNLOAD_PATH}"
+  if [[ -n "${IN_PROGRESS_TARGET_DIR}" ]]; then
+    warn "Removing partially-relocated model directory: ${IN_PROGRESS_TARGET_DIR}"
+    rm -rf "${IN_PROGRESS_TARGET_DIR}"
+  fi
+  exit 130
+}
+
+trap cleanup_on_exit EXIT
+trap 'handle_interrupt INT' INT
+trap 'handle_interrupt TERM' TERM
 printf '%s\n' "${EPHEMERAL_SCRIPT}" > "${EPHEMERAL_SCRIPT_FILE}"
 chmod +x "${EPHEMERAL_SCRIPT_FILE}"
 
@@ -248,9 +304,28 @@ for DEVICE in "${DEVICE_LIST[@]}"; do
     log "Processing device ${DEVICE} with precision ${RUN_PRECISION} for model '${MODEL}'."
   fi
 
-  bash "${EPHEMERAL_SCRIPT_FILE}" \
-    "${DOWNLOAD_ARGS[@]}" \
-    "${RUN_EXTRA_ARGS[@]}"
+  if [[ "${TIMEOUT_SECONDS}" == "0" ]]; then
+    bash "${EPHEMERAL_SCRIPT_FILE}" \
+      "${DOWNLOAD_ARGS[@]}" \
+      "${RUN_EXTRA_ARGS[@]}"
+  else
+    set +e
+    timeout --signal=TERM --kill-after=30s "${TIMEOUT_SECONDS}" \
+      bash "${EPHEMERAL_SCRIPT_FILE}" \
+      "${DOWNLOAD_ARGS[@]}" \
+      "${RUN_EXTRA_ARGS[@]}"
+    EXTERNAL_EXIT_CODE=$?
+    set -e
+
+    if [[ ${EXTERNAL_EXIT_CODE} -eq 124 ]]; then
+      err "External model download timed out after ${TIMEOUT_SECONDS}s."
+      err "Increase --timeout or set --timeout 0 to disable timeout."
+      exit 1
+    elif [[ ${EXTERNAL_EXIT_CODE} -ne 0 ]]; then
+      err "External model download script failed with exit code ${EXTERNAL_EXIT_CODE}."
+      exit ${EXTERNAL_EXIT_CODE}
+    fi
+  fi
 
   # ----------- Flatten directory -----------
   # The ephemeral container runs as root, so fix ownership before moving files.
@@ -285,7 +360,11 @@ for DEVICE in "${DEVICE_LIST[@]}"; do
 
     if [[ -n "${MODEL_SRC}" && -d "${MODEL_SRC}" ]]; then
       mkdir -p "${TARGET_DIR}"
+      IN_PROGRESS_TARGET_DIR="${TARGET_DIR}"
+      # Re-running the script leaves stale files from a prior download; clear them so mv doesn't fail.
+      rm -rf "${TARGET_DIR:?}"/*
       mv "${MODEL_SRC}"/* "${TARGET_DIR}"/
+      IN_PROGRESS_TARGET_DIR=""
       log "Relocated model to: ${TARGET_DIR}"
     else
       err "Could not find model files in nested structure at: ${NESTED_DIR}"
@@ -298,6 +377,9 @@ for DEVICE in "${DEVICE_LIST[@]}"; do
     MODEL_BASENAME="${MODEL##*/}"
     TARGET_DIR="${FINAL_DIR}/${MODEL_BASENAME}"
     mkdir -p "${TARGET_DIR}"
+    IN_PROGRESS_TARGET_DIR="${TARGET_DIR}"
+    # Re-running the script leaves a stale public/ dir from a prior download; clear it so mv doesn't fail.
+    rm -rf "${TARGET_DIR}/public"
     # Vision models may be nested under ultralytics/public/<model>.
     # Flatten to: ov_detection_models/<model>/public/<model>
     if [[ -d "${MODEL_DOWNLOAD_PATH}/ultralytics/public" ]]; then
@@ -308,6 +390,7 @@ for DEVICE in "${DEVICE_LIST[@]}"; do
       err "Could not find vision model files under ${MODEL_DOWNLOAD_PATH}/ultralytics/public or ${MODEL_DOWNLOAD_PATH}/public"
       exit 1
     fi
+    IN_PROGRESS_TARGET_DIR=""
     log "Relocated model to: ${TARGET_DIR}"
   fi
 

@@ -3,7 +3,7 @@
 docker run --rm --user=root \
   -e http_proxy -e https_proxy -e no_proxy \
   -v "$(dirname "$(readlink -f "$0")"):/opt/project" \
-  intel/dlstreamer:2026.3.0-ubuntu24-rc2 bash -c "$(cat <<EOF
+  intel/dlstreamer:2026.3.0-ubuntu24-rc3 bash -c "$(cat <<EOF
 
 cd /opt/project
 export HOST_IP="${1:-$(hostname -I | cut -f1 -d' ')}"
@@ -110,6 +110,7 @@ if [ "${ENABLE_UI:-false}" = "true" ] && [ -f ../docker-compose.yml ] && ! grep 
       print "      - ./console-addon/.env"
       print "    environment:"
       print "      - UI_PORT=8091"
+      print "      - UI_HOST=0.0.0.0"
       print "      - HOST_IP=${HOST_IP}"
       print "      - PIPELINE_SERVER_URL=http://dlstreamer-pipeline-server:8080"
       print "      - MQTT_HOST=broker"
