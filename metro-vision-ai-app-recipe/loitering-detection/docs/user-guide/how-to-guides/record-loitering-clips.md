@@ -90,6 +90,16 @@ written to the host, and this overlay does not download the video.
   `507 storage_full`. Remove old recordings with `DELETE /v1/records/<id>`.
 - The recordings are listed with the Stream Manager REST API (`GET /v1/records`) from inside the
   Docker network. No port is published to the host.
+
+  ```bash
+  docker exec dlstreamer-pipeline-server curl -s --noproxy '*' http://stream-manager:8080/v1/records | python3 -c '
+  import json, sys
+  print("recording_id\tstate\tcamera\tstart_ts\tend_ts")
+  for r in json.load(sys.stdin).get("items", []):
+      m = r.get("metadata") or {}
+      print("\t".join(str(x) for x in [r.get("recording_id"), r.get("state"), m.get("camera"), r.get("start_ts"), r.get("end_ts")]))
+  ' | column -t
+  ```
 - `docker compose down -v` removes the volume and every recording in it.
 
 ## Configure the recording
@@ -119,12 +129,13 @@ docker compose up -d
   H.264 or H.265 video track and **no credentials in the URL**. The camera must send NTP-based
   RTCP sender reports, and its clock must agree with the host. It rejects streams with sparse
   or irregular keyframes and streams whose timestamps jump by more than a second.
-- **Sample videos are re-encoded.** Stream Manager did not accept three of the four sample
-  videos when they were copied as they are (`-c copy`); their keyframes are about 8 seconds
-  apart. The default `RTSP_FEEDER_CODEC_ARGS` therefore re-encodes them with a keyframe every
-  30 frames and no B-frames. This uses a little over one CPU core for the four streams. Each
-  camera has its own `rtsp-stream-<N>` container, because a stall in a shared ffmpeg process at
-  the loop restart made Stream Manager reject every stream.
+- **Sample videos are converted.** Stream Manager requires regular keyframes (full frames), and
+  the sample videos have one only about every 8 seconds. The feeder therefore
+  converts the videos to have a keyframe every 30 frames, set by `RTSP_FEEDER_CODEC_ARGS`. This
+  uses a little over one CPU core for all four streams.
+- **One feeder container per camera.** Each camera runs in its own `rtsp-stream-<N>` container.
+  In a shared container, Stream Manager rejects every stream when the video loops back to the
+  start.
 - **Streams do not reconnect.** If a stream fails, Stream Manager does not reconnect it. The
   `loitering_events` element detects this, deletes the stream and registers it again. A
   recording in progress at that moment is lost.
