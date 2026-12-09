@@ -103,7 +103,7 @@ docker compose up -d
 
 | Variable | Default | Description |
 |----------|---------|-------------|
-| `PRE_EVENT_SEC` | `5` | Seconds of footage kept before the loitering threshold is crossed. Must not exceed `SM_BUFFER_LENGTH`. |
+| `PRE_EVENT_SEC` | `5` | Seconds of footage kept before the loitering threshold is crossed. Values above `SM_BUFFER_LENGTH` are capped to `SM_BUFFER_LENGTH` without a warning. |
 | `STOP_GRACE_SEC` | `3` | Seconds without any loiterer on a camera before its recording is stopped. |
 | `MAX_SESSION_SEC` | `300` | Length at which a session is split into a new recording. `0` means no limit. |
 | `SM_BUFFER_LENGTH` | `30` | Seconds of rolling history Stream Manager keeps per stream (5 to 300). It only limits the pre-roll, not the recording length. |
